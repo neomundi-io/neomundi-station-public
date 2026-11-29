@@ -4,6 +4,10 @@
 
 # NeoMundi Station
 
+**From controlled AI observations to verifiable evidence.**
+
+Station complements runtime instrumentation with documented test campaigns and traceable exports that can supply evidence for audit and technical assessment.
+
 ### Can you reproduce how your AI behaved under controlled test conditions?
 
 **Reproduce. Compare. Document.**
@@ -23,7 +27,7 @@ Compare measurements across campaigns to identify behavioral changes and potenti
 **INSTALL → TRACE → MEASURE → VERIFY → ACT**
 
 [![Measurement](https://img.shields.io/badge/Measurement-Measure-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement)
-[![Integrations](https://img.shields.io/badge/Integrations-7%20frameworks-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
+[![Integrations](https://img.shields.io/badge/Integrations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
 [![Station](https://img.shields.io/badge/Station-Observe-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
 [![Evidence](https://img.shields.io/badge/Evidence-Verify-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway)
 [![Use cases](https://img.shields.io/badge/Use_cases-Explore-64748b?style=flat-square)](https://github.com/neomundi-io/neomundi-use-cases)

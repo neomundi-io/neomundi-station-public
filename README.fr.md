@@ -4,6 +4,10 @@
 
 # NeoMundi Station
 
+**Des observations IA contrôlées aux preuves vérifiables.**
+
+Station complète l'instrumentation runtime par des campagnes documentées et des exports traçables qui peuvent alimenter les preuves d'audit et d'évaluation technique.
+
 ### Pouvez-vous reproduire le comportement de votre IA dans des conditions d'essai maîtrisées ?
 
 **Reproduire. Comparer. Documenter.**
@@ -23,7 +27,7 @@ Comparez les mesures entre campagnes pour repérer les évolutions comportementa
 **INSTALL → TRACE → MEASURE → VERIFY → ACT**
 
 [![Measurement](https://img.shields.io/badge/Measurement-Mesurer-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/README_FR.md)
-[![Intégrations](https://img.shields.io/badge/Int%C3%A9grations-7%20frameworks-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
+[![Intégrations](https://img.shields.io/badge/Int%C3%A9grations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
 [![Station](https://img.shields.io/badge/Station-Observer-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public/blob/main/README.fr.md)
 [![Evidence](https://img.shields.io/badge/Evidence-Verifier-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/README.fr.md)
 [![Use cases](https://img.shields.io/badge/Cas_d_usage-Explorer-64748b?style=flat-square)](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md)
