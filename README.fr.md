@@ -14,10 +14,6 @@ Station complète l'instrumentation runtime par des campagnes documentées et de
 
 ### Pouvez-vous reproduire le comportement de votre IA dans des conditions d'essai maîtrisées ?
 
-**Reproduire. Comparer. Documenter.**
-
-**Surveillez le comportement des IA dans la durée grâce à des observations répétées et contrôlées de leurs exécutions.**
-
 Comparez les mesures entre campagnes pour repérer les évolutions comportementales et les dérives potentielles dans des conditions d'essai documentées. Cette approche complète la mesure en exécution dans les applications, sans impliquer une interception continue du trafic de production.
 
 **Le problème :** sans questions, modèles et conditions d'exécution documentés, les résultats d'évaluation sont difficiles à comparer ou à auditer.
@@ -25,8 +21,6 @@ Comparez les mesures entre campagnes pour repérer les évolutions comportementa
 **Le bénéfice :** conduisez des campagnes d'observation contrôlées, conservez leurs conditions et leurs mesures, puis exportez des enregistrements traçables. Station ne décide pas de la conformité.
 
 [Architecture produit](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md) · [Audit des capacités](https://github.com/neomundi-io/.github/blob/main/docs/V2_FUNCTIONAL_AUDIT_2026-11-15.md) · [Tous les composants](https://github.com/orgs/neomundi-io/repositories)
-
-**Transformez vos observations contrôlées de l'IA en dossiers auditables, comparables et inspectables par votre équipe.**
 
 **INSTALL → TRACE → MEASURE → VERIFY → ACT**
 

@@ -14,10 +14,6 @@ Station complements runtime instrumentation with documented test campaigns and t
 
 ### Can you reproduce how your AI behaved under controlled test conditions?
 
-**Reproduce. Compare. Document.**
-
-**Monitor AI behavior over time through repeated, controlled observations of model executions.**
-
 Compare measurements across campaigns to identify behavioral changes and potential drift under documented test conditions. This complements application-level runtime measurement; it does not imply continuous interception of production traffic.
 
 **The problem:** when questions, models and execution conditions are not consistently recorded, AI evaluation results are hard to compare or audit.
@@ -25,8 +21,6 @@ Compare measurements across campaigns to identify behavioral changes and potenti
 **The benefit:** run controlled AI observation campaigns, preserve their conditions and measurements, and export traceable records. Station does not decide conformity.
 
 [Product architecture](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md) · [Capability audit](https://github.com/neomundi-io/.github/blob/main/docs/V2_FUNCTIONAL_AUDIT_2026-11-15.md) · [All components](https://github.com/orgs/neomundi-io/repositories)
-
-**Turn controlled AI observations into auditable records your team can compare and inspect.**
 
 **INSTALL → TRACE → MEASURE → VERIFY → ACT**
 
