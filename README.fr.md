@@ -41,7 +41,7 @@ Comparez les mesures entre campagnes pour repérer les évolutions comportementa
 ---
 
 
-**Vous utilisez déjà LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, le SDK OpenAI Agents ou le Microsoft Agent Framework ?** Les observations dont parle cette page peuvent être produites depuis le point d'accroche que votre framework vous donne déjà — sept paquets publiés, chacun avec un niveau de preuve calculé depuis une preuve versionnée : **[bibliothèque d'intégrations](https://github.com/neomundi-io/neomundi-integrations)**.
+**Vous utilisez déjà LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, le SDK OpenAI Agents ou le Microsoft Agent Framework ?** Les observations dont parle cette page peuvent être produites depuis le point d'accroche que votre framework vous donne déjà — des paquets publiés, chacun avec un niveau de preuve calculé depuis une preuve versionnée : **[bibliothèque d'intégrations](https://github.com/neomundi-io/neomundi-integrations)**.
 ## Une campagne reproductible, du protocole aux preuves
 
 <p align="center">
