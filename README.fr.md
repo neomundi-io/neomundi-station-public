@@ -4,6 +4,10 @@
 
 # NeoMundi Station
 
+**Une couche de mesure.**  
+**De multiples cas d’usage.**  
+**De multiples infrastructures.**
+
 **Des observations IA contrôlées aux preuves vérifiables.**
 
 Station complète l'instrumentation runtime par des campagnes documentées et des exports traçables qui peuvent alimenter les preuves d'audit et d'évaluation technique.
