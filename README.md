@@ -4,6 +4,10 @@
 
 # NeoMundi Station
 
+**One measurement layer.**  
+**Multiple use cases.**  
+**Multiple infrastructures.**
+
 **From controlled AI observations to verifiable evidence.**
 
 Station complements runtime instrumentation with documented test campaigns and traceable exports that can supply evidence for audit and technical assessment.
