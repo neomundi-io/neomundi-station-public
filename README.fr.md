@@ -4,40 +4,13 @@
 
 # NeoMundi Station
 
-**Une couche de mesure.**  
-**De multiples cas d’usage.**  
-**De multiples infrastructures.**
+Menez des campagnes de test contrôlées et comparez des mesures traçables.
 
-**Des observations IA contrôlées aux preuves vérifiables.**
+[![Ouvrir la Station](https://img.shields.io/static/v1?label=Station&message=Ouvrir%20la%20Station&color=0f766e&style=flat)](https://station.neomundi.org/)
 
-Station complète l'instrumentation runtime par des campagnes documentées et des exports traçables qui peuvent alimenter les preuves d'audit et d'évaluation technique.
+[Démarrer](START_HERE.fr.md) · [Explorer les preuves](EVIDENCE.fr.md) · [API de mesure](https://github.com/neomundi-io/neomundi-runtime-measurement)
 
-### Pouvez-vous reproduire le comportement de votre IA dans des conditions d'essai maîtrisées ?
-
-Comparez les mesures entre campagnes pour repérer les évolutions comportementales et les dérives potentielles dans des conditions d'essai documentées. Cette approche complète la mesure en exécution dans les applications, sans impliquer une interception continue du trafic de production.
-
-**Le problème :** sans questions, modèles et conditions d'exécution documentés, les résultats d'évaluation sont difficiles à comparer ou à auditer.
-
-**Le bénéfice :** conduisez des campagnes d'observation contrôlées, conservez leurs conditions et leurs mesures, puis exportez des enregistrements traçables. Station ne décide pas de la conformité.
-
-[Architecture produit](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md) · [Audit des capacités](https://github.com/neomundi-io/.github/blob/main/docs/V2_FUNCTIONAL_AUDIT_2026-11-15.md) · [Tous les composants](https://github.com/orgs/neomundi-io/repositories)
-
-**INSTALL → TRACE → MEASURE → VERIFY → ACT**
-
-[![Evidence Pack EU AI Act](https://img.shields.io/badge/EU_AI_Act-d%C3%A9monstration_Evidence_Pack-D4A545?style=flat-square)](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
-[![Measurement](https://img.shields.io/badge/Measurement-Mesurer-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/README_FR.md)
-[![Intégrations](https://img.shields.io/badge/Int%C3%A9grations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
-[![Station](https://img.shields.io/badge/Station-Observer-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public/blob/main/README.fr.md)
-[![Evidence](https://img.shields.io/badge/Evidence-Verifier-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/README.fr.md)
-[![Use cases](https://img.shields.io/badge/Cas_d_usage-Explorer-64748b?style=flat-square)](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md)
-
-**[Ouvrir la Station](https://station.neomundi.org/)** · **[Commencer](START_HERE.fr.md)** · **[Explorer les preuves](EVIDENCE.fr.md)**
-
-[Architecture produit](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md) · [Tous les composants](https://github.com/orgs/neomundi-io/repositories)
-
-**[neomundi.org](https://neomundi.org/)** · **[neomundi.io](https://neomundi.io/)**
-
-[Essayer l’API de mesure](https://controltower.neomundi.io/welcome)
+[Essayer l’API · 500 observations offertes](https://controltower.neomundi.io/welcome)
 
 </div>
 
