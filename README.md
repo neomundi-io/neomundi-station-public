@@ -37,6 +37,8 @@ Compare measurements across campaigns to identify behavioral changes and potenti
 
 **[neomundi.org](https://neomundi.org/)** · **[neomundi.io](https://neomundi.io/)**
 
+[Try the measurement API](https://controltower.neomundi.io/welcome)
+
 </div>
 
 ---
