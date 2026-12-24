@@ -21,7 +21,32 @@ Station est l'entrée produit de NeoMundi : un instrument pour observer les rép
 
 ## Ce qui est accessible aujourd'hui
 Lire les schémas et la documentation ne demande pas de compte. L'accès à Station hébergée est accordé au cas par cas ; voir les [conditions d'accès](README.fr.md#accès-à-la-station).
-Ce dépôt contient les contrats et la documentation publics, pas une implémentation déployable. SDK et MCP sont expérimentaux et gardent leurs propres conditions d'installation et de licence.
+Ce dépôt contient les contrats et la documentation publics, pas une implémentation déployable.
+
+## Lire une campagne
+
+Un [protocole](schemas/protocol.schema.json) fixe les questions et les conditions d’une [campagne](schemas/campaign.schema.json). Vérifiez si l’essai interroge un fournisseur en direct, rejoue un corpus figé ou utilise des données synthétiques. Un rejeu peut mesurer à nouveau une réponse existante sans interroger le modèle.
+
+| Enregistrement | Points à contrôler |
+| --- | --- |
+| [Observation](schemas/observation.schema.json) | Comparez `model_requested` et `model_served`. Si seul le modèle demandé est connu, le modèle utilisé reste inconnu. Consultez les paramètres effectifs, les temps de réponse et l’empreinte de la réponse. |
+| [Mesure](schemas/measurement.schema.json) | Comparez la version, la couverture des signaux et le motif d’une mesure dégradée ou absente. Ne regroupez que les essais ayant la même clé de comparabilité. |
+| [Évaluation de référence](schemas/reference_evaluation.schema.json) | Vérifiez la version de l’évaluateur avant d’interpréter son verdict. Un signal technique et un verdict de référence répondent à deux questions distinctes. |
+| [Preuve](schemas/evidence_record.schema.json) | Remontez la chaîne jusqu’à l’entrée d’origine. Chaque correction désigne l’entrée corrigée. |
+
+Station ne publie aucun score global, ne classe pas les modèles et ne déclare aucune dérive avant la clôture de la période de référence. Une mesure refusée reste visible avec son motif.
+
+### Transmettre les preuves
+
+Le [contrat d’interopérabilité](https://github.com/neomundi-io/neomundi-measurement-interoperability) définit le JSON signé qu’un destinataire peut contrôler de façon autonome. Son schéma exclut les questions, les réponses et les identifiants fournisseur bruts. Les [15 schémas Station](schemas/) décrivent les enregistrements internes. Vérifiez la version et les clés de vérification avant d’accepter un export. [Mode d’emploi du vérificateur](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/verifier/README.fr.md) · [Architecture produit en anglais](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md).
+
+Les contrôles techniques du cas expérimental Q-2 ont réussi avec une attestation Ed25519. Le verdict global reste **PARTIAL**. Le corpus figé est privé. Le [pilote OASSE](https://github.com/neomundi-io/use-case-oasse-runtime-governance) a son propre périmètre et ses propres preuves. Ces cas ne démontrent ni compatibilité universelle ni aptitude à la production.
+
+### Limites d’accès
+
+Prévoyez un registre par usage, un seul titulaire à la fois et un nouvel identifiant après chaque démonstration. L’interface de consultation permet de contrôler un texte déjà détenu par comparaison des empreintes. La lecture du texte brut exige une autorisation distincte.
+
+Pour les mesures directes, le [SDK Python](https://pypi.org/project/neomundi/) est disponible sur PyPI. Vérifiez la version, la licence et les modes pris en charge par chaque client avant de comparer ses résultats à ceux de Station.
 
 ## Que deviennent vos données ?
 Distinguer quatre flux : exécution de l'IA ; soumission pour mesure ; enregistrements internes ; restitution ou export vers un consommateur. L'interface en lecture seule et l'export d'interopérabilité ne décrivent pas tous les flux internes.
@@ -33,3 +58,13 @@ Glossaire, contrats, limites et guides d'intégration relèvent de la documentat
 Données pilotes, identifiants et résultats propres à un destinataire circulent par des canaux contrôlés. Une documentation approfondie sélectionnée peut être partagée sous NDA selon son périmètre ; un NDA ne donne accès ni aux secrets ni aux données d'autres pilotes.
 
 Les études antérieures conservent leur propre provenance. Elles ne prouvent pas que Station a produit leurs résultats.
+
+## Infrastructure et programmes de soutien
+
+La démarche indépendante d'observation et de mesure des IA de NeoMundi bénéficie de soutiens en matière d'infrastructure et de programmes d'accompagnement des startups :
+
+- **[Infomaniak](https://www.infomaniak.com/)** — Partenaire infrastructure soutenant le développement de l'instrument indépendant d'observation des IA de NeoMundi.
+- **[OVHcloud Startup Program](https://startup.ovhcloud.com/)** — NeoMundi participe au programme d'accompagnement des startups.
+- **[NVIDIA Inception](https://www.nvidia.com/en-us/startups/)** — NeoMundi est membre du programme NVIDIA Inception destiné aux startups innovantes.
+
+Ces relations soutiennent le développement de NeoMundi et n'impliquent ni certification ni approbation de ses résultats scientifiques.
