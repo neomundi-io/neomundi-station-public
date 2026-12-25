@@ -1,0 +1,34 @@
+{
+  "campagne": "support-inc-042-v1",
+  "journee": "2026-12-24",
+  "jour_de_campagne": 3,
+  "fuseau": "UTC",
+  "etat": "Archivé",
+  "series_absentes": [],
+  "totaux": {
+    "observations": 48,
+    "mesures": 48
+  },
+  "series": {
+    "anthropic": {
+      "attendues": 12,
+      "mesures": 12,
+      "observations": 12
+    },
+    "mistral": {
+      "attendues": 12,
+      "mesures": 12,
+      "observations": 12
+    },
+    "openai": {
+      "attendues": 12,
+      "mesures": 12,
+      "observations": 12
+    },
+    "ovhcloud": {
+      "attendues": 12,
+      "mesures": 12,
+      "observations": 12
+    }
+  }
+}

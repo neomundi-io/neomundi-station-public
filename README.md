@@ -10,6 +10,8 @@ Compare two chatbot runs and see which signals were measured, what was unavailab
 
 [Read the campaign guide](START_HERE.md) · [Inspect the 15 schemas](schemas/) · [Explore evidence](EVIDENCE.md)
 
+**[Public campaign register](https://github.com/neomundi-io/neomundi-station-public/tree/archives-publiques-quotidiennes/campagnes)**
+
 </div>
 
 <a id="what-it-does-in-plain-terms"></a>

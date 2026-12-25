@@ -10,6 +10,8 @@ Comparez deux essais d’un chatbot. Identifiez les signaux mesurés, les donné
 
 [Lire le guide des campagnes](START_HERE.fr.md) · [Consulter les 15 schémas](schemas/) · [Explorer les preuves](EVIDENCE.fr.md)
 
+**[Registre public des campagnes](https://github.com/neomundi-io/neomundi-station-public/tree/archives-publiques-quotidiennes/campagnes)**
+
 </div>
 
 <a id="ce-que-ça-fait-simplement"></a>
