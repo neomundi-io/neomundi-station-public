@@ -1,0 +1,28 @@
+name: Archives quotidiennes Station
+on:
+  schedule:
+    - cron: '30 10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: archives-quotidiennes-station
+jobs:
+  archives:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: archives-publiques-quotidiennes
+      - name: Lire les compteurs publics de Station
+        run: |
+          curl --fail --silent --show-error --max-time 30 --retry 3 \
+            https://station.neomundi.org/data/preuves-quotidiennes.json -o "$RUNNER_TEMP/compteurs.json"
+          python3 scripts/generer-archives-station.py "$RUNNER_TEMP/compteurs.json" .
+      - name: Publier les nouvelles journées
+        run: |
+          git add campagnes
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualise les archives quotidiennes Station"
+          git push origin HEAD:archives-publiques-quotidiennes
