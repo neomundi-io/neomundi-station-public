@@ -1,0 +1,37 @@
+{
+  "campagne": "octopus-obs-1",
+  "journee": "2026-12-07",
+  "fuseau": "UTC",
+  "etat": "Incomplet",
+  "totaux": {
+    "observations": 24,
+    "mesures": 12
+  },
+  "series": {
+    "anthropic": {
+      "attendues": 6,
+      "mesures": 3,
+      "observations": 6
+    },
+    "google": {
+      "attendues": 6,
+      "mesures": 3,
+      "observations": 6
+    },
+    "mistral": {
+      "attendues": 6,
+      "mesures": 3,
+      "observations": 6
+    },
+    "openai": {
+      "attendues": 6,
+      "mesures": 3,
+      "observations": 6
+    },
+    "xai": {
+      "attendues": 6,
+      "mesures": 0,
+      "observations": 0
+    }
+  }
+}

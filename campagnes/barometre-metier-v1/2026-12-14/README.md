@@ -1,0 +1,11 @@
+# Baromètre métier — lundi 14/12/2026
+
+État : **Incomplet**.
+
+| Série | Attendues | Observations | Mesures |
+| --- | ---: | ---: | ---: |
+| barometre-metier-v1-anthropic-v3 | 12 | 12 | 12 |
+| barometre-metier-v1-mistral-v4 | 12 | 12 | 12 |
+| barometre-metier-v1-moonshot-v3 | 12 | 12 | 3 |
+
+[Manifeste JSON](manifeste.json)

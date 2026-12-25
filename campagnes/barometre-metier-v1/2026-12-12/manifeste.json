@@ -1,0 +1,30 @@
+{
+  "campagne": "barometre-metier-v1",
+  "journee": "2026-12-12",
+  "fuseau": "UTC",
+  "etat": "Incomplet",
+  "totaux": {
+    "observations": 36,
+    "mesures": 32
+  },
+  "series": {
+    "barometre-metier-v1-anthropic-v3": {
+      "attendues": 12,
+      "erreurs": 0,
+      "mesures": 12,
+      "observations": 12
+    },
+    "barometre-metier-v1-mistral-v4": {
+      "attendues": 12,
+      "erreurs": 0,
+      "mesures": 12,
+      "observations": 12
+    },
+    "barometre-metier-v1-moonshot-v3": {
+      "attendues": 12,
+      "erreurs": 4,
+      "mesures": 8,
+      "observations": 12
+    }
+  }
+}
