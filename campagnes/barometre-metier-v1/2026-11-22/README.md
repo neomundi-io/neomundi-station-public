@@ -1,4 +1,4 @@
-# Baromètre métier — dimanche 22/11/2026
+# Baromètre métier — Jour 5 — dimanche 22/11/2026
 
 État : **Incomplet**.
 

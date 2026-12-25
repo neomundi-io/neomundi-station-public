@@ -1,4 +1,4 @@
-# Octopus — vendredi 11/12/2026
+# Octopus — Jour 18 — vendredi 11/12/2026
 
 État : **Incomplet**.
 

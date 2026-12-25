@@ -1,4 +1,4 @@
-# Support informatique — INC-042 — mercredi 23/12/2026
+# Support informatique — INC-042 — Jour 2 — mercredi 23/12/2026
 
 État : **Archivé**.
 

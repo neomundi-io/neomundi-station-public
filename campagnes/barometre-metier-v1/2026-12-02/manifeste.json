@@ -1,8 +1,10 @@
 {
   "campagne": "barometre-metier-v1",
   "journee": "2026-12-02",
+  "jour_de_campagne": 15,
   "fuseau": "UTC",
   "etat": "Incomplet",
+  "series_absentes": [],
   "totaux": {
     "observations": 36,
     "mesures": 24

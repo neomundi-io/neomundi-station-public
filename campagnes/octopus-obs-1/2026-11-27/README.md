@@ -1,4 +1,4 @@
-# Octopus — vendredi 27/11/2026
+# Octopus — Jour 4 — vendredi 27/11/2026
 
 État : **Incomplet**.
 

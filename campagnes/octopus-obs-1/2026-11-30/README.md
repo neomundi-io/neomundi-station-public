@@ -1,4 +1,4 @@
-# Octopus — lundi 30/11/2026
+# Octopus — Jour 7 — lundi 30/11/2026
 
 État : **Incomplet**.
 

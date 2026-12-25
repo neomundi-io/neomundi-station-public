@@ -1,4 +1,4 @@
-# Baromètre métier — jeudi 10/12/2026
+# Baromètre métier — Jour 23 — jeudi 10/12/2026
 
 État : **Incomplet**.
 

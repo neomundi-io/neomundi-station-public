@@ -1,4 +1,4 @@
-# Baromètre métier — dimanche 13/12/2026
+# Baromètre métier — Jour 26 — dimanche 13/12/2026
 
 État : **Incomplet**.
 

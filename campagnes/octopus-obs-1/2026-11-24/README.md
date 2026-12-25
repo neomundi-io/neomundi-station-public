@@ -1,4 +1,4 @@
-# Octopus — mardi 24/11/2026
+# Octopus — Jour 1 — mardi 24/11/2026
 
 État : **Incomplet**.
 

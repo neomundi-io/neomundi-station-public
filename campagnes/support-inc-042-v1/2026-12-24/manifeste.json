@@ -1,8 +1,10 @@
 {
   "campagne": "support-inc-042-v1",
   "journee": "2026-12-24",
+  "jour_de_campagne": 3,
   "fuseau": "UTC",
   "etat": "Archivé",
+  "series_absentes": [],
   "totaux": {
     "observations": 48,
     "mesures": 48

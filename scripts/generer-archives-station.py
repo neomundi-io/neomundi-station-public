@@ -14,6 +14,15 @@ titres = {
     "octopus-obs-1": "Octopus",
     "support-inc-042-v1": "Support informatique — INC-042",
 }
+fenetres = {
+    "barometre-metier-v1": (date(2026, 11, 18), date(2026, 12, 14)),
+    "octopus-obs-1": (date(2026, 11, 24), date(2027, 5, 24)),
+    "support-inc-042-v1": (date(2026, 12, 22), date(2027, 3, 21)),
+}
+series_attendues = {
+    "octopus-obs-1": {"anthropic", "google", "mistral", "openai"},
+    "support-inc-042-v1": {"anthropic", "mistral", "openai", "ovhcloud"},
+}
 jours_semaine = ("lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche")
 
 def ecrire_json(chemin, data):
@@ -28,11 +37,13 @@ for campagne, jours in source.items():
     index.append(f"- [{titres[campagne]}]({campagne}/)")
     entete = ["# " + titres[campagne], "", "Journées en UTC. Les chiffres proviennent des manifestes d’archives.", "",
               "| Jour | Observations archivées | Mesures archivées | État |", "| --- | ---: | ---: | --- |"]
-    jour = date.fromisoformat(max(jours))
-    debut = date.fromisoformat(min(jours))
+    debut, fin = fenetres[campagne]
+    dernier_jour_clos = datetime.fromisoformat(preuve["genere_le"]).date() - timedelta(days=1)
+    jour = min(fin, dernier_jour_clos)
     while jour >= debut:
         iso = jour.isoformat()
-        libelle = f"{jours_semaine[jour.weekday()]} {jour:%d/%m/%Y}"
+        numero = (jour - debut).days + 1
+        libelle = f"Jour {numero} — {jours_semaine[jour.weekday()]} {jour:%d/%m/%Y}"
         series = jours.get(iso)
         if series is None:
             entete.append(f"| {libelle} | — | — | Archive indisponible |")
@@ -40,13 +51,15 @@ for campagne, jours in source.items():
             journal = dossier / iso
             journal.mkdir(exist_ok=True)
             totaux = {champ: sum(compteurs[champ] for compteurs in series.values()) for champ in ("observations", "mesures")}
-            incomplet = any(
+            series_absentes = sorted(series_attendues.get(campagne, set()) - series.keys())
+            incomplet = bool(series_absentes) or any(
                 data["attendues"] is not None and data["mesures"] < data["attendues"]
                 for data in series.values()
             )
             etat = "Incomplet" if incomplet else "Archivé"
             ecrire_json(journal / "manifeste.json", {
-                "campagne": campagne, "journee": iso, "fuseau": "UTC", "etat": etat,
+                "campagne": campagne, "journee": iso, "jour_de_campagne": numero, "fuseau": "UTC", "etat": etat,
+                "series_absentes": series_absentes,
                 "totaux": totaux, "series": series,
             })
             lignes = [f"# {titres[campagne]} — {libelle}", "", f"État : **{etat}**.",

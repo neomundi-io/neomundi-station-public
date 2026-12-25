@@ -1,4 +1,4 @@
-# Baromètre métier — mercredi 25/11/2026
+# Baromètre métier — Jour 8 — mercredi 25/11/2026
 
 État : **Incomplet**.
 

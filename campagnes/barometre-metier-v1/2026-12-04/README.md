@@ -1,4 +1,4 @@
-# Baromètre métier — vendredi 04/12/2026
+# Baromètre métier — Jour 17 — vendredi 04/12/2026
 
 État : **Incomplet**.
 

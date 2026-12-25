@@ -1,4 +1,4 @@
-# Baromètre métier — mercredi 02/12/2026
+# Baromètre métier — Jour 15 — mercredi 02/12/2026
 
 État : **Incomplet**.
 

@@ -1,4 +1,4 @@
-# Baromètre métier — samedi 12/12/2026
+# Baromètre métier — Jour 25 — samedi 12/12/2026
 
 État : **Incomplet**.
 

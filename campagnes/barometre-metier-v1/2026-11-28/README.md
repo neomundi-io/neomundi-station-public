@@ -1,4 +1,4 @@
-# Baromètre métier — samedi 28/11/2026
+# Baromètre métier — Jour 11 — samedi 28/11/2026
 
 État : **Incomplet**.
 

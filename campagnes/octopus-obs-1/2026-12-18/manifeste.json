@@ -1,8 +1,10 @@
 {
   "campagne": "octopus-obs-1",
   "journee": "2026-12-18",
+  "jour_de_campagne": 25,
   "fuseau": "UTC",
   "etat": "Incomplet",
+  "series_absentes": [],
   "totaux": {
     "observations": 24,
     "mesures": 24
