@@ -32,7 +32,8 @@ def verifier_contrats(lignes,jwks):
             raise ValueError("Empreinte de réponse divergente")
         contrat=ligne.get("contrat")
         if contrat:
-            assert contrat["identity"]["request_id"]==ligne["mesure"]["neomundi_measurement_id"]
+            if contrat["identity"]["request_id"] != ligne["mesure"]["neomundi_measurement_id"]:
+                raise ValueError("Identifiant de mesure discordant")
             items.append({"contrat":contrat})
     if not items:
         return
@@ -79,6 +80,20 @@ def publier_jour(dossier,jour,contenu,jwks):
         sections.append(f"| {ligne['slot']} | {ligne['provider']} | {ligne['prompt_version']} | "
             f"{ligne['repetition_index']+1} | {ligne['execution_status']} | {mesure.get('status','absente')} | "
             f"{'vérifié' if ligne.get('contrat') else ligne.get('preuve_etat','en attente')} |")
+    sections.extend(["", "## Créneaux (heure de Paris)", ""])
+    etats = {
+        "complet": "complet",
+        "incomplet": "incomplet",
+        "en_cours_de_collecte": "collecte en cours",
+        "planifie": "planifié",
+    }
+    for creneau in data.get("creneaux", []):
+        heure = creneau["heure_paris"][11:16]
+        attendu = creneau["observations_attendues"]
+        sections.append(
+            f"- {heure} · {etats[creneau['etat']]} · {creneau['observations']}/{attendu} observations "
+            f"· {creneau['contrats']}/{attendu} contrats."
+        )
     (dossier/"README.md").write_text("\n".join(sections)+"\n",encoding="utf-8")
 
 def main():
@@ -100,7 +115,7 @@ def main():
             raise ValueError("Relevé modifié pendant la publication ou empreinte divergente")
         publier_jour(dossier/jour,jour,contenu,jwks)
     docs=[f"# {TITRE}","",
-        "Réponses fictives, références, mesures et contrats RGC vérifiés. Journées en heure de Paris.","",
+        "Questions fondées sur des situations fictives, réponses intégrales et références. Les signatures des contrats RGC et les empreintes des réponses sont contrôlées avant publication. Journées en heure de Paris.","",
         "OpenGateLLM auto-hébergé et Mistral direct. Les deux configurations peuvent servir des versions différentes. Albert API est hors périmètre.","",
         "[Protocole](protocole.json) · [Clés publiques RGC](https://api.neomundi.io/v1/rgc/jwks)",""]
     for f in sorted(dossier.glob("*/releve.json"),reverse=True):
