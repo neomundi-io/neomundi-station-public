@@ -4,6 +4,7 @@ Journées en UTC. Les chiffres proviennent des manifestes d’archives.
 
 | Jour | Observations archivées | Mesures archivées | État |
 | --- | ---: | ---: | --- |
+| [Jour 32 — vendredi 25/12/2026](2026-12-25/) | 24 | 24 | Incomplet |
 | [Jour 31 — jeudi 24/12/2026](2026-12-24/) | 24 | 24 | Incomplet |
 | [Jour 30 — mercredi 23/12/2026](2026-12-23/) | 24 | 24 | Incomplet |
 | [Jour 29 — mardi 22/12/2026](2026-12-22/) | 24 | 24 | Incomplet |
