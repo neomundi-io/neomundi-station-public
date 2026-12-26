@@ -1,0 +1,12 @@
+# France Travail — Stabilité des réponses sur le cumul emploi-chômage
+
+OpenGateLLM auto-hébergé et son modèle Mistral. Observation indépendante de NeoMundi.
+
+Réponses intégrales à des situations fictives, mesures et contrats par journée de Paris.
+
+[Protocole](protocole.md) · [Preuves vérifiables](preuves.md)
+
+## Résultats quotidiens
+
+- [Jour 2 — 2026-12-26](2026-12-26/) · 3 mesures · 3 contrats
+- [Jour 1 — 2026-12-25](2026-12-25/) · 3 mesures · 3 contrats
