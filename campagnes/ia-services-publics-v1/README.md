@@ -1,6 +1,6 @@
 # IA et services publics — La même question, la même réponse ?
 
-Réponses fictives, références, mesures et contrats RGC vérifiés. Journées en heure de Paris.
+Questions fondées sur des situations fictives, réponses intégrales et références. Les signatures des contrats RGC et les empreintes des réponses sont contrôlées avant publication. Journées en heure de Paris.
 
 OpenGateLLM auto-hébergé et Mistral direct. Les deux configurations peuvent servir des versions différentes. Albert API est hors périmètre.
 
