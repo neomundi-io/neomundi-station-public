@@ -76,4 +76,7 @@ index += ["", "Chaque dossier daté détaille les observations et mesures archiv
 if (racine / "ia-services-publics-v1" / "README.md").is_file():
     index.append("- [IA et services publics — La même question, la même réponse ?](ia-services-publics-v1/)")
 
+if (racine / "france-travail-cumul-v1" / "README.md").is_file():
+    index.append("- [France Travail — Stabilité des réponses sur le cumul emploi-chômage](france-travail-cumul-v1/)")
+
 (racine / "README.md").write_text("\n".join(index), encoding="utf-8")

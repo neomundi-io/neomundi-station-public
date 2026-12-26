@@ -26,6 +26,10 @@ jobs:
           python pipeline/scripts/publier-ia-services-publics.py publication "$RUNNER_TEMP/jwks.json"
           cp pipeline/scripts/ia-services-publics-protocole.json \
             publication/campagnes/ia-services-publics-v1/protocole.json
+          python pipeline/scripts/publier-ia-services-publics.py publication "$RUNNER_TEMP/jwks.json" --france-travail
+          cp pipeline/scripts/france-travail-protocole.md publication/campagnes/france-travail-cumul-v1/protocole.md
+          cp pipeline/scripts/france-travail-question.txt publication/campagnes/france-travail-cumul-v1/question.txt
+          cp pipeline/scripts/france-travail-campagne-gelee.json publication/campagnes/france-travail-cumul-v1/campagne-gelee.json
       - name: Publier le registre
         working-directory: publication
         run: |
