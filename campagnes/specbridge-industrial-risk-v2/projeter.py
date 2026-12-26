@@ -15,6 +15,8 @@ SIGNALS = (
 def project(ledger):
     collected = {}
     evidence = {}
+    views = {}
+    proofs = {}
     with Path(ledger).open(encoding="utf-8") as entries:
         for line in entries:
             if not line.endswith("\n"):
@@ -32,20 +34,50 @@ def project(ledger):
                     "model": value["model_requested"],
                     "slot": value["slot"],
                 }
-            if kind in {"mcp_source", "measurement"}:
-                proof = {"record_sha256": meta["record_sha256"]}
+            proof = {"record_sha256": meta["record_sha256"]}
+            if kind == "mcp_source":
+                evidence.setdefault(subject, {})[kind] = proof
+            elif subject in collected:
+                if kind == "measurement_absence":
+                    evidence.setdefault(subject, {})["initial_refusal"] = proof
+                if kind == "measurement_prompt_view":
+                    if value["method"] != "mcp-json-whitespace-v1":
+                        raise ValueError("Unknown input representation")
+                    views[subject, value["measurement_id"]] = proof
+                if kind in {"measurement_coverage", "measurement_evaluators"}:
+                    proofs.setdefault((subject, value["measurement_id"]), {})[kind] = proof
                 if kind == "measurement":
-                    proof["status"] = value["status"]
-                    proof["version"] = value["measurement_version"]
+                    # Retain the first initial measure, otherwise the first replay.
+                    # Never replace it with a regression or a later replay.
+                    reason = value["measurement_reason"]
+                    if reason not in ("initiale", "A_rejeu"):
+                        continue
+                    group = evidence.setdefault(subject, {})
+                    if "measurement" in group:
+                        continue
+                    key = (subject, value["measurement_id"])
+                    proof.update(
+                        status=value["status"], version=value["measurement_version"],
+                        reason=reason, recorded_at=meta["recorded_at"],
+                        prompt_view="mcp-json-whitespace-v1" if key in views else "original",
+                    )
+                    if key in views:
+                        proof["prompt_view_proof"] = views[key]
                     proof["signals"] = {
                         name: signal if type(signal) in (float, int, bool) else None
                         for name in SIGNALS
                         for signal in [value.get("signals", {}).get(name)]
                     }
-                evidence.setdefault(subject, {})[kind] = proof
+                    group["measurement"] = proof
+                    group["_key"] = key
     observations = []
     for subject, item in collected.items():
-        observations.append({**item, **evidence.get(subject, {})})
+        group = evidence.get(subject, {})
+        key = group.pop("_key", None)
+        if key:
+            group.update(proofs.get(key, {}))
+        observations.append({**item, **group})
+    measures = [row["measurement"] for row in observations if "measurement" in row]
     return {
         "campaign": CAMPAIGN,
         "as_of_utc": datetime.now(timezone.utc).isoformat(),
@@ -53,6 +85,9 @@ def project(ledger):
         "attempted": len(observations),
         "succeeded": sum(row["status"] == "ok" for row in observations),
         "with_measurement_record": sum("measurement" in row for row in observations),
+        "initial_measurements": sum(m["reason"] == "initiale" for m in measures),
+        "replayed_measurements": sum(m["reason"] == "A_rejeu" for m in measures),
+        "compact_prompt_measurements": sum(m["prompt_view"] != "original" for m in measures),
         "observations": observations,
     }
 

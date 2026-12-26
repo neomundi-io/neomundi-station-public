@@ -8,6 +8,7 @@ La série Station couvre 24 questions et trois répétitions à chacun des trois
 - [Protocole, analyse et limites](PROTOCOLE.md)
 - [Première projection vérifiée](premiere-projection.json)
 - [Projection actualisée sur Station](https://station.neomundi.org/specbridge/resultats.json)
+- [Incident du 26 décembre, méthode de mesure et contrôle public](CORRECTIF.md)
 - [Script de projection](projeter.py)
 
 ## Vérification et reproduction
