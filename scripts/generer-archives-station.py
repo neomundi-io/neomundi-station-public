@@ -73,4 +73,7 @@ for campagne, jours in source.items():
         jour -= timedelta(days=1)
     (dossier / "README.md").write_text("\n".join(entete) + "\n", encoding="utf-8")
 index += ["", "Chaque dossier daté détaille les observations et mesures archivées par série. Les fichiers contiennent uniquement des compteurs. Une archive indisponible ne permet pas de conclure à l’absence de collecte.", ""]
+if (racine / "ia-services-publics-v1" / "README.md").is_file():
+    index.append("- [IA et services publics — La même question, la même réponse ?](ia-services-publics-v1/)")
+
 (racine / "README.md").write_text("\n".join(index), encoding="utf-8")

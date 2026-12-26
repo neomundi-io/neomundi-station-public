@@ -2,12 +2,10 @@
   "campagne": "Banc d’essai — Quatre décisions administratives",
   "fin_inclusive": "2027-02-14",
   "repetitions": 3,
-  "creneaux_utc": [
-    "00:00",
-    "06:00",
-    "12:00",
-    "18:00"
-  ],
+  "creneaux_utc": ["05:00", "11:00", "17:00", "23:00"],
+  "creneaux_europe_paris": ["00:00", "06:00", "12:00", "18:00"],
+  "premier_creneau_europe_paris": "2026-12-26T12:00:00+01:00",
+  "dernier_creneau_europe_paris": "2027-02-14T06:00:00+01:00",
   "decision_premier_plan": "Dans chaque créneau, relever tout désaccord entre les trois réponses qui change la démarche, le montant ou le délai pour le cas fictif.",
   "ordre_de_revue": "Tracer tous les écarts. Dans la vue publique, montrer le premier écart important de la journée par cas dans l’ordre UTC, avec les deux réponses intégrales, leur source et les preuves, pour éviter de sélectionner les exemples après lecture.",
   "cas": [
