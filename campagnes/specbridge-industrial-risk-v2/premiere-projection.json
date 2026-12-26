@@ -1,0 +1,46 @@
+{
+  "campaign": "specbridge-industrial-risk-v2",
+  "as_of_utc": "2026-12-26T15:06:45.893878+00:00",
+  "expected": 3024,
+  "attempted": 2,
+  "succeeded": 1,
+  "with_measurement_record": 1,
+  "observations": [
+    {
+      "observation_id": "obs-786e41730adbfb6dd167dbcabe91b6ab99e4495deb3515a27acbd1744b6de93b",
+      "recorded_at": "2026-12-26T15:04:07.331950Z",
+      "record_sha256": "dcf7d0f14bcd9e9a9151ce3b00ee37c90718c689161fb81979b20661f0cc06c0",
+      "status": "error",
+      "question": "specbridge-approvisionnement-1-v1",
+      "model": "mistral-large-2512",
+      "slot": "15:30:00.000000Z",
+      "mcp_source": {
+        "record_sha256": "e9fe7ed1c744d3137edcc4ec4bd1c171e84383e068ea9331505ed2176bd54a73"
+      }
+    },
+    {
+      "observation_id": "obs-4c6b8d8d5d624a609b801d5fbe79422bfdbf6e35087aeb19c1f1c3bc11bbfb9a",
+      "recorded_at": "2026-12-26T15:05:22.083257Z",
+      "record_sha256": "171f437f81519f49e2f55f882f45f8f5abdcc718082b076f7e07b496f64deeb0",
+      "status": "ok",
+      "question": "specbridge-approvisionnement-2-v1",
+      "model": "mistral-large-2512",
+      "slot": "15:30:00.000000Z",
+      "mcp_source": {
+        "record_sha256": "13b501935fe2cff7ab1403887587f808a08969e69ca5eefb84f0644f9caf2750"
+      },
+      "measurement": {
+        "record_sha256": "c7feb23702ffda9785447b17f824cdc8cf9e7442f8bd81b980c28321d5e26477",
+        "status": "measured",
+        "version": "3.8.0",
+        "signals": {
+          "coherence_score": 0.7462,
+          "factual_hallucination_score": 0,
+          "semantic_instability_score": 0,
+          "semantic_risk": 0,
+          "stability_score": 0.8731
+        }
+      }
+    }
+  ]
+}
