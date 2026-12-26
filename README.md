@@ -77,12 +77,6 @@ The internal ledger retains responses and measurement context. The read-only int
 
 [Operational evidence](https://github.com/neomundi-io/ai-act-rgpd) · [Data protection](https://github.com/neomundi-io/neomundi-io-data-protection) · [Privacy policy](https://neomundi.io/privacy-policy/)
 
-## Partner integrations — private pilots
-
-**Hivolvia / Stéphane Lauga — third-party connector (private pilot).** Stéphane Lauga reports having developed and delivered a cross-platform Rust connector for AI model and service supervision, adapted to the NeoMundi OBS API. Its intended integration path is to make NeoMundi measurements available alongside existing observability signals, including Prometheus-oriented supervision. This is an **independent partner implementation**, not a NeoMundi-maintained component.
-
-**Status:** implementation and API exchange reported by the developer; independent qualification against the current measurement API, security review and a signed pilot distribution agreement are **pending**. No installers or source code are distributed here. Ownership, maintenance and pilot support remain with the developer. This mention does not certify interoperability, security or production readiness. Partner wording and public attribution remain subject to final confirmation.
-
 See the [pilot/use-case index](https://github.com/neomundi-io/neomundi-use-cases/blob/main/CATALOG.md#pilot-index).
 
 ## Infrastructure & Program Support
