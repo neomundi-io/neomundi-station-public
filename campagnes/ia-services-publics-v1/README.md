@@ -6,3 +6,4 @@ OpenGateLLM auto-hébergé et Mistral direct. Les deux configurations peuvent se
 
 [Protocole](protocole.json) · [Clés publiques RGC](https://api.neomundi.io/v1/rgc/jwks)
 
+- [Jour 1 — 2026-12-26](2026-12-26/) · 24 mesures · 24 contrats
