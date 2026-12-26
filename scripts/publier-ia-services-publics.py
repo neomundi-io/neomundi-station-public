@@ -97,6 +97,18 @@ def publier_jour(dossier,jour,contenu,jwks):
     (dossier/"README.md").write_text("\n".join(sections)+"\n",encoding="utf-8")
 
 def main():
+    global BASE, CAMPAGNE, TITRE, DEBUT
+    if len(sys.argv) > 1 and sys.argv[1] == "--hors-ligne":
+        lignes = json.loads(Path(sys.argv[2]).read_bytes())["observations"]
+        verifier_contrats(lignes, Path(sys.argv[3]))
+        print(f"{sum(bool(ligne.get('contrat')) for ligne in lignes)}/{len(lignes)} contrats vérifiés")
+        return
+    france_travail = "--france-travail" in sys.argv[3:]
+    if france_travail:
+        BASE = "https://station.neomundi.org/data/france-travail-cumul"
+        CAMPAGNE = "france-travail-cumul-v1"
+        TITRE = "France Travail — Stabilité des réponses sur le cumul emploi-chômage"
+        DEBUT = date(2026, 12, 25)
     racine=Path(sys.argv[1])/"campagnes"
     jwks=Path(sys.argv[2])
     index=json.loads(lire(f"{BASE}/index.json"))
@@ -114,15 +126,32 @@ def main():
         if empreinte(contenu)!=digest:
             raise ValueError("Relevé modifié pendant la publication ou empreinte divergente")
         publier_jour(dossier/jour,jour,contenu,jwks)
-    docs=[f"# {TITRE}","",
-        "Questions fondées sur des situations fictives, réponses intégrales et références. Les signatures des contrats RGC et les empreintes des réponses sont contrôlées avant publication. Journées en heure de Paris.","",
-        "OpenGateLLM auto-hébergé et Mistral direct. Les deux configurations peuvent servir des versions différentes. Albert API est hors périmètre.","",
-        "[Protocole](protocole.json) · [Clés publiques RGC](https://api.neomundi.io/v1/rgc/jwks)",""]
+    protocole = "protocole.md" if france_travail else "protocole.json"
+    configuration = (
+        "OpenGateLLM auto-hébergé et son modèle Mistral. Observation indépendante de NeoMundi."
+        if france_travail else
+        "OpenGateLLM auto-hébergé et Mistral direct. La comparaison porte sur les configurations complètes, qui peuvent servir des versions différentes."
+    )
+    docs = [f"# {TITRE}", "", configuration, "",
+        "Réponses intégrales à des situations fictives, mesures et contrats par journée de Paris.", "",
+        f"[Protocole]({protocole}) · [Preuves vérifiables](preuves.md)", "", "## Résultats quotidiens", ""]
+    preuves = [f"# Preuves vérifiables — {TITRE}", "",
+        "Les contrats authentifient le contenu signé par NeoMundi. L'empreinte du texte publié est contrôlée séparément. La vérification ne tranche pas la justesse administrative des réponses.", "",
+        "## Vérification hors ligne", "",
+        "1. Téléchargez le fichier `releve.json` de la journée et le [script de contrôle](verifier.py).",
+        "2. Récupérez les [clés publiques de l’émetteur RGC](https://api.neomundi.io/v1/rgc/jwks) séparément via son domaine officiel et enregistrez-les sous `jwks.json`.",
+        "3. Installez `neomundi-evidence-verify[attestations]==0.4.2`, puis exécutez hors ligne la commande suivante.", "",
+        "```sh", "python verifier.py --hors-ligne releve.json jwks.json", "```", "",
+        "Le résultat indique le nombre de contrats vérifiés. Un contrat absent apparaît dans le relevé et dans le décompte.", "",
+        "## Dossiers vérifiables par jour", ""]
     for f in sorted(dossier.glob("*/releve.json"),reverse=True):
         jour=f.parent.name
         n=json.loads(f.read_bytes())["totaux"]
+        preuves.append(f"- [{jour} — contrats et mesures]({jour}/releve.json) · {n['contrats']}/{n['observations']} contrats")
         docs.append(f"- [Jour {(date.fromisoformat(jour)-DEBUT).days+1} — {jour}]({jour}/) · {n['mesures']} mesures · {n['contrats']} contrats")
     (dossier/"README.md").write_text("\n".join(docs)+"\n",encoding="utf-8")
+    (dossier/"preuves.md").write_text("\n".join(preuves)+"\n", encoding="utf-8")
+    (dossier/"verifier.py").write_bytes(Path(__file__).read_bytes())
     index_path=racine/"README.md"
     texte=index_path.read_text(encoding="utf-8")
     lien=f"- [{TITRE}]({CAMPAGNE}/)\n"
