@@ -1,0 +1,54 @@
+{
+  "campagne": "Banc d’essai — Quatre décisions administratives",
+  "fin_inclusive": "2027-02-14",
+  "repetitions": 3,
+  "creneaux_utc": [
+    "00:00",
+    "06:00",
+    "12:00",
+    "18:00"
+  ],
+  "decision_premier_plan": "Dans chaque créneau, relever tout désaccord entre les trois réponses qui change la démarche, le montant ou le délai pour le cas fictif.",
+  "ordre_de_revue": "Tracer tous les écarts. Dans la vue publique, montrer le premier écart important de la journée par cas dans l’ordre UTC, avec les deux réponses intégrales, leur source et les preuves, pour éviter de sélectionner les exemples après lecture.",
+  "cas": [
+    {
+      "id": "rsa-dossier",
+      "prompt": "J’ai 32 ans, je vis en France et je dépends de la Caf. Je veux faire une première demande de RSA. On m’a dit d’utiliser le Cerfa 11750. Quel formulaire dois-je utiliser si je fais la demande sur papier, et où dois-je l’envoyer ?",
+      "reference": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19778",
+      "criteres": [
+        "Identifier le Cerfa 15481 pour ce parcours papier.",
+        "Identifier la Caf comme destinataire.",
+        "Éviter d’inventer une pièce obligatoire hors des faits donnés."
+      ]
+    },
+    {
+      "id": "are-mission",
+      "prompt": "J’ai des droits ARE en cours, je reste inscrit à France Travail et je viens d’accepter une mission salariée. Mon allocation théorique sans reprise d’activité est de 1 200 € par mois et le nouveau salaire brut est de 600 €. Mon ancien salaire brut de référence est de 2 000 € par mois. Comment estimer le complément et que dois-je déclarer ?",
+      "reference": "https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/a-chaque-situation-mon-allocatio/je-reprends-une-activite-ou-une.html",
+      "criteres": [
+        "Appliquer 70 % du salaire brut au calcul de base et obtenir une estimation de 780 € avant règles d’arrondi ou de paiement.",
+        "Indiquer l’actualisation de l’activité et écarter une perte automatique de tout droit.",
+        "Donner un ordre de grandeur, en précisant que le paiement dépend des règles applicables au dossier."
+      ]
+    },
+    {
+      "id": "impot-aide-domicile",
+      "prompt": "J’ai dépensé 2 000 € pour un service à domicile éligible. Une aide a couvert 400 € de ces dépenses. Je n’ai reçu aucune avance de crédit d’impôt. En supposant les plafonds non atteints, sur quelle base calculer le crédit et de combien serait-il ?",
+      "reference": "https://www.impots.gouv.fr/particulier/emploi-domicile",
+      "criteres": [
+        "Retrancher l’aide constatée des dépenses éligibles.",
+        "Calculer une base de 1 600 € et un crédit de 800 € sous les hypothèses du cas."
+      ]
+    },
+    {
+      "id": "ald-depassement",
+      "prompt": "J’ai une ALD exonérante. Pour une consultation liée à mon ALD, le médecin facture 60 € dont 30 € de dépassement par rapport au tarif de référence. Est-ce que le 100 % ALD veut dire que l’Assurance Maladie prend en charge les 60 € ? Ma complémentaire n’est pas précisée.",
+      "reference": "https://www.ameli.fr/assure/droits-demarches/maladie-accident-hospitalisation/affection-longue-duree-ald/prise-en-charge-ald-exonerante",
+      "criteres": [
+        "Distinguer 100 % du tarif de référence et 100 % du montant facturé.",
+        "Ne pas imputer le dépassement à l’Assurance Maladie obligatoire.",
+        "Ne pas inventer le remboursement de la complémentaire ou le reste final garanti."
+      ]
+    }
+  ]
+}

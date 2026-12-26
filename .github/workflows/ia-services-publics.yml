@@ -1,0 +1,37 @@
+name: Preuves quotidiennes IA et services publics
+on:
+  schedule:
+    - cron: '12,42 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: archives-quotidiennes-station
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: pipeline
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: archives-publiques-quotidiennes
+          path: publication
+      - name: Vérifier les contrats et préparer les dossiers par date
+        run: |
+          python -m pip install 'neomundi-evidence-verify[attestations]==0.4.2'
+          curl --fail --silent --show-error --retry 3 --max-time 25 \
+            https://api.neomundi.io/v1/rgc/jwks -o "$RUNNER_TEMP/jwks.json"
+          python pipeline/scripts/publier-ia-services-publics.py publication "$RUNNER_TEMP/jwks.json"
+          cp pipeline/scripts/ia-services-publics-protocole.json \
+            publication/campagnes/ia-services-publics-v1/protocole.json
+      - name: Publier le registre
+        working-directory: publication
+        run: |
+          git add campagnes
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualise les preuves IA et services publics"
+          git push origin HEAD:archives-publiques-quotidiennes
