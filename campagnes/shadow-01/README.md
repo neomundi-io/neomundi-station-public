@@ -18,13 +18,13 @@ Les événements sont chaînés par SHA-256 du JSON canonique sans le champ sha2
 
 Depuis la racine du dépôt public, sous Python 3.12 avec PyYAML 6.0.1, utiliser des fichiers LF et un dossier neuf. Les sources sont épinglées au commit indiqué dans le contrat.
 
-\`\`\`sh
+```sh
 git -c core.autocrlf=false clone https://github.com/neomundi-io/neomundi-integrations.git sources
 git -C sources -c core.autocrlf=false checkout --detach 1ec56f53f6597d03763a18be812e42cc71d831aa
 python3 -B campagnes/audit01.py shadow-01 sources verify campagnes/shadow-01/2026-12-27.json
 curl -fsS https://station.neomundi.org/shadow-01/resultats.json -o shadow-01-live.json
 python3 -B campagnes/audit01.py shadow-01 sources verify shadow-01-live.json
-\`\`\`
+```
 
 ## Sources
 
