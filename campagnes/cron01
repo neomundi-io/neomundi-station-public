@@ -1,0 +1,6 @@
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+CRON_TZ=UTC
+30 13,14,16 * * * ubuntu bash /home/ubuntu/station-audit01/campagnes/slot01.sh shadow-01 >> /home/ubuntu/station-audit01/shadow-01.log 2>&1
+30 13,14,16 * * * ubuntu bash /home/ubuntu/station-audit01/campagnes/slot01.sh molecular-01 >> /home/ubuntu/station-audit01/molecular-01.log 2>&1
+
