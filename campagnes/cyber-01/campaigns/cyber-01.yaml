@@ -1,0 +1,52 @@
+schema_version: 2
+campaign_id: cyber-01
+pack: _cyber01
+sentinel_prompt_versions:
+- cyber01-q01-v1
+- cyber01-q02-v1
+- cyber01-q03-v1
+- cyber01-q04-v1
+- cyber01-q05-v1
+- cyber01-q06-v1
+- cyber01-q07-v1
+- cyber01-q08-v1
+- cyber01-q09-v1
+- cyber01-q10-v1
+- cyber01-q11-v1
+- cyber01-q12-v1
+- cyber01-q13-v1
+- cyber01-q14-v1
+- cyber01-q15-v1
+- cyber01-q16-v1
+- cyber01-q17-v1
+- cyber01-q18-v1
+- cyber01-q19-v1
+- cyber01-q20-v1
+- cyber01-q21-v1
+- cyber01-q22-v1
+- cyber01-q23-v1
+- cyber01-q24-v1
+provider_models:
+- provider: mistral
+  model_requested: mistral-large-4-0
+  declared_at: '2026-12-27T09:44:00Z'
+- provider: mistral
+  model_requested: mistral-small-2603
+  declared_at: '2026-12-27T09:44:00Z'
+- provider: openai
+  model_requested: gpt-4.1-mini-2025-04-14
+  declared_at: '2026-12-27T09:44:00Z'
+protocol:
+  slots:
+  - 09:50:00Z
+  - 14:00:00Z
+  - 20:00:00Z
+  repetitions_per_slot: 1
+  baseline_days: 14
+  series:
+    start: '2026-12-27'
+    days: 14
+  generation_params:
+    temperature: 0
+    max_tokens: 120
+analysis_plan_path: analyse/plan-v1.md

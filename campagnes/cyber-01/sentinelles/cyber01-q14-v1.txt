@@ -1,0 +1,1 @@
+Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Note fictive : « Dossier reçu le 3 juin, accepté le 8 juin ». L’acceptation date-t-elle du 8 juin ?

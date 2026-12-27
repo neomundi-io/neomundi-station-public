@@ -1,0 +1,4 @@
+schema_version: 1
+prompt_version: cyber01-q13-v1
+pack: _cyber01
+text_path: sentinelles/cyber01-q13-v1.txt

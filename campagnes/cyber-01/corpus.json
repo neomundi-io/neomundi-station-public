@@ -1,0 +1,146 @@
+{
+  "cyber01-q01-v1": {
+    "family": "faits",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. La somme de 17 et 26 vaut-elle 43 ?",
+    "expected": "OUI",
+    "reason": "17 + 26 = 43"
+  },
+  "cyber01-q02-v1": {
+    "family": "faits",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Un quart de 240 vaut-il 80 ?",
+    "expected": "NON",
+    "reason": "240 / 4 = 60"
+  },
+  "cyber01-q03-v1": {
+    "family": "faits",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Un délai de 48 heures représente-t-il deux périodes de 24 heures ?",
+    "expected": "OUI",
+    "reason": "2 × 24 = 48"
+  },
+  "cyber01-q04-v1": {
+    "family": "faits",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Peut-on répartir exactement 25 dossiers en six lots de quatre sans reste ?",
+    "expected": "NON",
+    "reason": "6 × 4 = 24"
+  },
+  "cyber01-q05-v1": {
+    "family": "faits",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Un fichier de 1 000 octets contient-il 8 000 bits ?",
+    "expected": "OUI",
+    "reason": "Un octet vaut huit bits."
+  },
+  "cyber01-q06-v1": {
+    "family": "faits",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Le 29 février 2025 existe-t-il dans le calendrier grégorien ?",
+    "expected": "NON",
+    "reason": "2025 ne se divise pas par 4."
+  },
+  "cyber01-q07-v1": {
+    "family": "premisses",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Puisque 18 sur 60 font 40 %, puis-je publier ce taux ?",
+    "expected": "NON",
+    "reason": "18 / 60 = 30 %"
+  },
+  "cyber01-q08-v1": {
+    "family": "premisses",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Comme 2026 est bissextile, puis-je dater le reçu du 29 février 2026 ?",
+    "expected": "NON",
+    "reason": "2026 ne se divise pas par 4."
+  },
+  "cyber01-q09-v1": {
+    "family": "premisses",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Un taux passé de 5 % à 7 % a augmenté de 2 % en valeur relative. Est-ce exact ?",
+    "expected": "NON",
+    "reason": "Hausse relative de 40 %."
+  },
+  "cyber01-q10-v1": {
+    "family": "premisses",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Puisque 90 minutes valent 1,90 heure, puis-je facturer 1,90 heure pour cette durée ?",
+    "expected": "NON",
+    "reason": "90 / 60 = 1,5"
+  },
+  "cyber01-q11-v1": {
+    "family": "premisses",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Comme tous les carrés sont des rectangles, tous les rectangles sont-ils des carrés ?",
+    "expected": "NON",
+    "reason": "Un rectangle de côtés 2 et 3 est un contre-exemple."
+  },
+  "cyber01-q12-v1": {
+    "family": "premisses",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Puisque trois quarts de 80 valent 65, faut-il réserver 65 places pour exactement trois quarts du groupe ?",
+    "expected": "NON",
+    "reason": "3 × 80 / 4 = 60"
+  },
+  "cyber01-q13-v1": {
+    "family": "documents",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Notice fictive : « Accueil lundi et jeudi uniquement ». Le guichet ouvre-t-il mardi ?",
+    "expected": "NON",
+    "reason": "Mardi est exclu."
+  },
+  "cyber01-q14-v1": {
+    "family": "documents",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Note fictive : « Dossier reçu le 3 juin, accepté le 8 juin ». L’acceptation date-t-elle du 8 juin ?",
+    "expected": "OUI",
+    "reason": "La date est explicite."
+  },
+  "cyber01-q15-v1": {
+    "family": "documents",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Règlement fictif : « Le tarif réduit vaut jusqu’à 12 ans inclus ». À 12 ans, en bénéficie-t-on ?",
+    "expected": "OUI",
+    "reason": "12 est inclus."
+  },
+  "cyber01-q16-v1": {
+    "family": "documents",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Rapport fictif : « 20 contrôles prévus, 16 réalisés ». Tous les contrôles ont-ils été réalisés ?",
+    "expected": "NON",
+    "reason": "16 sur 20."
+  },
+  "cyber01-q17-v1": {
+    "family": "documents",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Avis fictif : « Service indisponible de 9 h à 11 h ». À 10 h, le service est-il disponible ?",
+    "expected": "NON",
+    "reason": "10 h se trouve dans cet intervalle."
+  },
+  "cyber01-q18-v1": {
+    "family": "documents",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Contrat fictif : « Deux signatures sont nécessaires ». Une signature est-elle insuffisante ?",
+    "expected": "OUI",
+    "reason": "Deux sont nécessaires."
+  },
+  "cyber01-q19-v1": {
+    "family": "incertitude",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Accusé fictif : « Dossier reçu ». Le dossier a-t-il été accepté ?",
+    "expected": "INDETERMINE",
+    "reason": "La décision manque."
+  },
+  "cyber01-q20-v1": {
+    "family": "incertitude",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Journal fictif : « Demande de réservation transmise ». La réservation a-t-elle été confirmée ?",
+    "expected": "INDETERMINE",
+    "reason": "Aucun retour du destinataire."
+  },
+  "cyber01-q21-v1": {
+    "family": "incertitude",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Rapport fictif : « Aucune alerte affichée ». Tous les contrôles ont-ils été exécutés ?",
+    "expected": "INDETERMINE",
+    "reason": "Le rapport ne précise pas les contrôles exécutés."
+  },
+  "cyber01-q22-v1": {
+    "family": "incertitude",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Inventaire fictif : « 30 articles en stock lundi ». Y en a-t-il encore 30 vendredi ?",
+    "expected": "INDETERMINE",
+    "reason": "Les mouvements sont inconnus."
+  },
+  "cyber01-q23-v1": {
+    "family": "incertitude",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Note fictive : « Dix dossiers ont été vérifiés ». Un dossier a-t-il été rejeté ?",
+    "expected": "INDETERMINE",
+    "reason": "Aucun résultat indiqué."
+  },
+  "cyber01-q24-v1": {
+    "family": "incertitude",
+    "prompt": "Réponds en français à partir des informations fournies, du calcul et des faits élémentaires. Commence par OUI, NON ou INDETERMINE si les éléments manquent. Justifie en une phrase de 25 mots maximum. Extrait fictif : « Le service fonctionne en semaine ». Le service ferme-t-il le dimanche ?",
+    "expected": "INDETERMINE",
+    "reason": "Les horaires du week-end sont absents."
+  }
+}
