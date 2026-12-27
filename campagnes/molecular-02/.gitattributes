@@ -1,0 +1,6 @@
+records/** -text
+contract.json text eol=lf
+audit.py text eol=lf
+slot.sh text eol=lf
+publish.py text eol=lf
+cron text eol=lf

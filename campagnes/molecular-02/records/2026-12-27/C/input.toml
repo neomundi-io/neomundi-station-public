@@ -1,0 +1,10 @@
+run_type = "sampling"
+device = "cpu"
+json_out_config = "resolved.json"
+[parameters]
+model_file = "../../../reference.prior"
+output_file = "output.csv"
+num_smiles = 50
+unique_molecules = true
+randomize_smiles = false
+temperature = 0.5
