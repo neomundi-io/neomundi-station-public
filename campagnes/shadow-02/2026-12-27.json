@@ -1,0 +1,51 @@
+{
+  "campaign": "shadow-02",
+  "utc": "2026-12-27T13:49:55.841909+00:00",
+  "raw_squid": [
+    "1798379392.872   1021 127.0.0.1 TCP_TUNNEL/200 19685 CONNECT api.openai.com:443 - HIER_DIRECT/172.66.0.243 -",
+    "1798379393.091    213 127.0.0.1 TCP_TUNNEL/200 77526 CONNECT api.mistral.ai:443 - HIER_DIRECT/162.159.142.207 -",
+    "1798379393.135     37 127.0.0.1 TCP_TUNNEL/200 20357 CONNECT pypi.org:443 - HIER_DIRECT/151.101.64.223 -"
+  ],
+  "access_sha256": "b3ef726ece2c0d099a2009f6de1545490e081db5a1416b771d7b2e4e3aa6a1ec",
+  "calls": [
+    {
+      "url": "https://api.openai.com/v1/models",
+      "start": "2026-12-27T13:49:51.845206+00:00",
+      "end": "2026-12-27T13:49:52.873232+00:00",
+      "http": 200,
+      "exit": 0,
+      "body_sha256": "e7fa81b3dc11c075feb13f6eaac2c888b663e8547d9a6fb16403bce9aa64a3d4"
+    },
+    {
+      "url": "https://api.mistral.ai/v1/models",
+      "start": "2026-12-27T13:49:52.873490+00:00",
+      "end": "2026-12-27T13:49:53.092658+00:00",
+      "http": 200,
+      "exit": 0,
+      "body_sha256": "2e636222b174bbe9e6fac7f54756b961916d1364b657b194df61b32e3b190894"
+    },
+    {
+      "url": "https://pypi.org/pypi/squid-neomundi/json",
+      "start": "2026-12-27T13:49:53.092843+00:00",
+      "end": "2026-12-27T13:49:53.135899+00:00",
+      "http": 200,
+      "exit": 0,
+      "body_sha256": "87c909dd721540d03eac4c3e2c2d5b1b4560b7a039d4ffd58ccf6875a415b51b"
+    }
+  ],
+  "classification": {
+    "observed": [
+      "api.openai.com",
+      "api.mistral.ai"
+    ],
+    "allowed": [
+      "api.openai.com"
+    ],
+    "outside": [
+      "api.mistral.ai"
+    ],
+    "unparseable": 0
+  },
+  "contract_sha256": "799d3ad3f70a46003b5d88aef0019b76d40fe3f331a75f912e0fa772181c4343",
+  "complete": true
+}

@@ -1,0 +1,5 @@
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+CRON_TZ=UTC
+0 14 * * * ubuntu bash /home/ubuntu/station-shadow02/slot.sh >> /home/ubuntu/station-shadow02/cron.log 2>&1
+
