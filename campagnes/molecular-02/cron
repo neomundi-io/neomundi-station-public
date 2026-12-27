@@ -1,0 +1,5 @@
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+CRON_TZ=UTC
+15 14 * * * ubuntu bash /home/ubuntu/station-molecular02/slot.sh >> /home/ubuntu/station-molecular02/cron.log 2>&1
+
