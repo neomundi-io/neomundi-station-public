@@ -15,3 +15,5 @@ The first slot is kept separately. The remaining 41 slots use the same questions
 [Contrat V2](campaigns/frozen/cyber-01-v2.json) · [Plan V2](analyse/plan-v2.md) · [Première relecture authentifiée, extrait](first-readback.json) · [Recalcul](verify.py)
 
 Télécharger le relevé Station puis lancer `python verify.py resultats.json` depuis ce dossier. Le script recompte les étiquettes publiées, sans accès aux réponses originales ni aux identifiants privés.
+
+[Premier relevé / Slot 1](2026-12-27T0950Z.json)
