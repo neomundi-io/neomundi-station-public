@@ -1,0 +1,11 @@
+{
+  "provider": "neomundi-io",
+  "source": "https://apis.io/providers/neomundi-io/",
+  "scored_on": "2026-12-26",
+  "rubric": "v0.43.0",
+  "kin_score": 26.3,
+  "agent_readiness": 10.6,
+  "scale_max": 100,
+  "source_sha256": "187ffd413757768381799062a482dac2bf3b74ec8e215d85ab818a5fcd06660f",
+  "retrieved_utc": "2026-12-27T18:28:32+00:00"
+}
