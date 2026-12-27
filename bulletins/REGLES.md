@@ -2,6 +2,8 @@
 
 ## Le bulletin quotidien
 
+La publication est automatique après les contrôles techniques. La relecture éditoriale se fait après publication. Le silence du responsable ne bloque jamais le bulletin et ne vaut pas validation scientifique.
+
 La date du titre est le jour étudié. Pour chaque campagne suivie, répondre en quatre lignes, sans langage commercial, dans les deux langues.
 
 1. Quelle question concrète cherche-t-on à éclairer ?
@@ -13,7 +15,9 @@ Si la source manque, écrire « sans archive disponible ». Une campagne termin�
 
 ## Un encadré facultatif par découverte
 
-Une journée sans découverte mérite son bulletin. Le générateur v1 ne publie aucune interprétation automatiquement. Une découverte est une pièce éditoriale distincte relue avant publication, liée au numéro par son identifiant et conservée sous `discoveries/AAAA/identifiant/` avec ses versions FR et EN.
+Une journée sans découverte mérite son bulletin. Publier automatiquement les constats admissibles, même avant la première lecture humaine. Une découverte est liée au numéro par son identifiant et conservée sous `discoveries/AAAA/identifiant/` avec ses versions FR et EN. Indiquer « Analyse automatique » et le niveau de preuve. Un défaut de collecte reste un constat sur les données, jamais une découverte sur le comportement d’un modèle.
+
+Le programme de publication vérifie la source publique, les droits de diffusion, les chiffres, les limites, la concordance FR/EN et les liens. Si un constat échoue à ces contrôles, exclure ce seul constat, signaler le motif en privé et publier le reste vérifiable. Aucun texte libre issu du rapport interne ne peut être repris tel quel.
 
 **Gabarit**
 
@@ -35,7 +39,11 @@ Un score de cohérence ne mesure pas à lui seul la vérité d’une réponse. S
 | Résultat reproduit | Nouvelle exécution documentée sur un autre échantillon ou environnement. Dire qui l’a réalisée et préciser son indépendance. |
 | Hypothèse non confirmée | Critère annoncé non atteint après vérification. Conserver le signal initial et le résultat contradictoire. |
 
-Aucun passage automatique d’un statut à l’autre par simple ancienneté. Les conclusions sensibles et les mentions de tiers nécessitent une relecture humaine.
+Aucun passage automatique d’un statut à l’autre par simple ancienneté. Pour les tiers, décrire uniquement le comportement observé dans le périmètre documenté. Ne jamais présenter une causalité incertaine ou une validation externe non obtenue comme acquise.
+
+## Relecture après publication
+
+La notification renvoie au bulletin en ligne. Aucune action quotidienne du responsable n’est requise. Une relecture peut confirmer, nuancer ou invalider le constat. En cas de correction, garder le lien stable, dater et expliquer la modification dans les deux langues, relier la version initiale et synchroniser le correctif sur les canaux de diffusion. Ne jamais rendre publiques des données confidentielles dans le journal de correction.
 
 ## Mémoire transversale
 
