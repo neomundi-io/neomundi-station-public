@@ -1,7 +1,8 @@
 name: Archives quotidiennes Station
 on:
   schedule:
-    - cron: '30 10 * * *'
+    - cron: '12 6 * * *'
+      timezone: "Europe/Paris"
   workflow_dispatch:
 permissions:
   contents: write
