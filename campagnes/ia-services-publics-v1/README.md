@@ -8,6 +8,6 @@ Réponses intégrales à des situations fictives, mesures et contrats par journ�
 
 ## Résultats quotidiens
 
-- [Jour 3 — 2026-12-28](2026-12-28/) · 24 mesures · 24 contrats
+- [Jour 3 — 2026-12-28](2026-12-28/) · 72 mesures · 72 contrats
 - [Jour 2 — 2026-12-27](2026-12-27/) · 96 mesures · 96 contrats
 - [Jour 1 — 2026-12-26](2026-12-26/) · 48 mesures · 48 contrats
