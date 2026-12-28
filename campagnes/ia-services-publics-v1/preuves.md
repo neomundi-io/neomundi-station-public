@@ -16,6 +16,6 @@ Le résultat indique le nombre de contrats vérifiés. Un contrat absent appara�
 
 ## Dossiers vérifiables par jour
 
-- [2026-12-28 — contrats et mesures](2026-12-28/releve.json) · 72/72 contrats
+- [2026-12-28 — contrats et mesures](2026-12-28/releve.json) · 96/96 contrats
 - [2026-12-27 — contrats et mesures](2026-12-27/releve.json) · 96/96 contrats
 - [2026-12-26 — contrats et mesures](2026-12-26/releve.json) · 48/48 contrats
