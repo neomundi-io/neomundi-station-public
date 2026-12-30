@@ -155,10 +155,14 @@
     "fichiers": {
       "dictionnaire.json": "aa6e25f9f368b4746491129dc7d70c8ee82e240d9bc2de42174e9820bf1823fb",
       "exceptions.csv": "034b9fda67d3922fa7099b2aadfdc349e37ac1075c06db5b16d13ec1dca6f7b4",
-      "lire.html": "37602f33620ff3405624877132d97a47d14a0ae250f20fa0b1c5865c9088bfd2",
-      "observations.jsonl": "1f8a102670ab177bd6ff45f15f4413e7d557d4660bc47f39450de7ae9b2a71f2",
+      "lire.html": "612912e3c5c5515cecb087c82f4ddc707d256defb78ed6f50d593cbbd5224843",
+      "observations.jsonl": "8489636256381c73dcc0677950ea85ae72a8db968f894e3c62a5c9ead6df27f2",
       "protocole.json": "d4ac8a05628114ffa3b837302ac431e1a3c6c4ed79b28b2913447f8fe3fae509",
-      "synthese.csv": "034b9fda67d3922fa7099b2aadfdc349e37ac1075c06db5b16d13ec1dca6f7b4"
+      "synthese.csv": "034b9fda67d3922fa7099b2aadfdc349e37ac1075c06db5b16d13ec1dca6f7b4",
+      "fichiers/sample_ai_conversation_log.ndjson": "c6721479a68ef0641f5464bdfaddf04e77f3b20cef28186b1232f226f88bd44c",
+      "fichiers/sample_gateway_http.ndjson": "21a4d1c75c3fdb5d4af1d62ee9949dc7cb1aa4c54e3b9f75d715987e885a24f6",
+      "fichiers/sample_gateway_network.ndjson": "71f240ad438e5683b22bdad14107aef18b266ae095c91b069bd450d4c569bb63",
+      "fichiers/sample_netskope_events.ndjson": "5455ffe04ca048e5e0688c477da3b087cf6df83930ceeea74d7cb44a8d12babb"
     }
   },
   {
@@ -194,14 +198,18 @@
     "textes": 0,
     "avec_question": 0,
     "avec_mesure": 0,
-    "note": "Consulter les entrées, sorties et traces de chaque passage dans les pièces.",
+    "note": "Trois contrôles quotidiens des mêmes trois essais historiques. Les trois CSV ont été retrouvés dans les fixtures à la révision gelée et vérifiés contre les empreintes des reçus. Deux sorties distinctes.",
     "fichiers": {
       "dictionnaire.json": "aa6e25f9f368b4746491129dc7d70c8ee82e240d9bc2de42174e9820bf1823fb",
       "exceptions.csv": "f1cc3e57ef5498353ec8129d957c8df8c115e69c1dc6c7ea1902f9af39e25a72",
-      "lire.html": "ba02d96ecc4ef111d3da7de20e1f19dbabd4b32d72aa922da708219ff8eac1ff",
-      "observations.jsonl": "247c8739204a182a9903b8819956e362c815fc45b68a6d53c4641c013882ca36",
+      "lire.html": "0f0f4d279c48f218181b6784fcefa5e8d8d29970a6f9e8727e109c676f2de8ba",
+      "observations.jsonl": "7357a05e3f9309b4de609c926a447c1335c22cadc455242a8b311fe4d6ca0907",
       "protocole.json": "ff86f95eacdf9393885a1d45eb5d7354a700f54856f8c49fc200b2e90b97e424",
-      "synthese.csv": "f1cc3e57ef5498353ec8129d957c8df8c115e69c1dc6c7ea1902f9af39e25a72"
+      "synthese.csv": "f1cc3e57ef5498353ec8129d957c8df8c115e69c1dc6c7ea1902f9af39e25a72",
+      "fichiers/e2_qualification_20261226T225643Z.json": "87e05f3942cfed4c21b01f8df14f0f502a40cb57159515ff76d498e52c90e688",
+      "fichiers/sampling_seed42_run1.csv": "bf9829703e19a1fd48a8fbbd3ef35b7290279c6e314068e899a719b52f62ec29",
+      "fichiers/sampling_seed42_run2.csv": "bf9829703e19a1fd48a8fbbd3ef35b7290279c6e314068e899a719b52f62ec29",
+      "fichiers/sampling_seed7.csv": "a9fdb358dfd25a21032cb0d27d5020f6615541c20ee78689547223974bc3b73b"
     }
   },
   {
