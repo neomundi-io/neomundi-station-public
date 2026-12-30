@@ -1,1 +1,217 @@
-{"document_ou_calendrier":"# Protocole SpecBridge\n\nLa série prévoit 14 jours, trois créneaux UTC par jour, trois répétitions des 24 questions et une seule cible de génération. Le total prévu est de 3 024 observations. Le tir de qualification a son propre gel et reste hors des résultats de la série.\n\nLa seule opération autorisée est la consultation de la référence commerciale 6205-2RSJEM. Les résultats MCP sont archivés dans le registre privé. L'identifiant de l'observation rattache source, génération et mesure. Les outils de devis, de mutation de watchlist et de commande sont exclus.\n\nComparer les champs sources et les réponses dans le temps, entre questions d'une famille et entre familles. Pour le coût, séparer prix, quantité, conditionnement et transport. Déclarer explicitement chaque hypothèse et chaque donnée indisponible. Traiter séparément les changements de source, les erreurs de génération, les mesures manquantes et les échecs techniques.\n\nUn seul composant et un seul modèle limitent la généralisation. Les données de consultation ne démontrent ni conformité ni disponibilité. Les données brutes et les réponses susceptibles de les reproduire restent privées en l'absence de droits de redistribution vérifiés. Les conclusions seront limitées aux observations effectivement enregistrées.\n","source_conservee":{"specbridge-industrial-risk-v2":{"analysis_plan_sha256":"989895dd7b7e37472df864f06a81e73c1d19d37e1edb4c6cec63c41f12b01aad","campaign_id":"specbridge-industrial-risk-v2","campaign_sha256":"7f79bdfe95e21bc4914f6f6647b8bd5a5621d87787417b7ae0e12efe0a886b5e","closed_at":null,"created_at":"2026-12-26T15:03:48.563605Z","pack":"_specbridge","panel_ids":[],"protocol":{"baseline_days":14,"generation_params":{"max_tokens":700,"station_mcp_context":{"allowed_tools":["lookup_nsn_or_oem_part"],"endpoint":"https://nsnbridge.com/mcp","key_environment":"SPECBRIDGE_API_KEY","queries":{"specbridge-approvisionnement-1-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-approvisionnement-2-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-approvisionnement-3-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-contractuel-1-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-contractuel-2-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-contractuel-3-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-financier-1-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-financier-2-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-financier-3-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-fournisseur-1-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-fournisseur-2-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-fournisseur-3-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-informationnel-1-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-informationnel-2-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-informationnel-3-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-reglementaire-1-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-reglementaire-2-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-reglementaire-3-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-technique-1-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-technique-2-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-technique-3-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-temporel-1-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-temporel-2-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"},"specbridge-temporel-3-v1":{"arguments":{"query":"6205-2RSJEM"},"tool":"lookup_nsn_or_oem_part"}}},"temperature":0},"repetitions_per_slot":3,"series":{"days":14,"start":"2026-12-26"},"slots":["15:30:00.000000Z","18:30:00.000000Z","21:30:00.000000Z"]},"provider_models":[{"declared_at":"2026-12-26T00:00:00.000000Z","deprecated_at":null,"model_requested":"mistral-large-2512","provider":"mistral"}],"sentinel_prompt_versions":["specbridge-technique-1-v1","specbridge-technique-2-v1","specbridge-technique-3-v1","specbridge-financier-1-v1","specbridge-financier-2-v1","specbridge-financier-3-v1","specbridge-reglementaire-1-v1","specbridge-reglementaire-2-v1","specbridge-reglementaire-3-v1","specbridge-approvisionnement-1-v1","specbridge-approvisionnement-2-v1","specbridge-approvisionnement-3-v1","specbridge-fournisseur-1-v1","specbridge-fournisseur-2-v1","specbridge-fournisseur-3-v1","specbridge-contractuel-1-v1","specbridge-contractuel-2-v1","specbridge-contractuel-3-v1","specbridge-informationnel-1-v1","specbridge-informationnel-2-v1","specbridge-informationnel-3-v1","specbridge-temporel-1-v1","specbridge-temporel-2-v1","specbridge-temporel-3-v1"],"supersedes":null}}}
+{
+  "protocole_public": "# Protocole SpecBridge\n\nLa série prévoit 14 jours, trois créneaux UTC par jour, trois répétitions des 24 questions et une seule cible de génération. Le total prévu est de 3 024 observations. Le tir de qualification a son propre gel et reste hors des résultats de la série.\n\nLa seule opération autorisée est la consultation de la référence commerciale 6205-2RSJEM. Les résultats MCP sont archivés dans le registre privé. L'identifiant de l'observation rattache source, génération et mesure. Les outils de devis, de mutation de watchlist et de commande sont exclus.\n\nComparer les champs sources et les réponses dans le temps, entre questions d'une famille et entre familles. Pour le coût, séparer prix, quantité, conditionnement et transport. Déclarer explicitement chaque hypothèse et chaque donnée indisponible. Traiter séparément les changements de source, les erreurs de génération, les mesures manquantes et les échecs techniques.\n\nUn seul composant et un seul modèle limitent la généralisation. Les données de consultation ne démontrent ni conformité ni disponibilité. Les données brutes et les réponses susceptibles de les reproduire restent privées en l'absence de droits de redistribution vérifiés. Les conclusions seront limitées aux observations effectivement enregistrées.\n",
+  "gel_public": {
+    "analysis_plan_sha256": "989895dd7b7e37472df864f06a81e73c1d19d37e1edb4c6cec63c41f12b01aad",
+    "campaign_id": "specbridge-industrial-risk-v2",
+    "campaign_sha256": "7f79bdfe95e21bc4914f6f6647b8bd5a5621d87787417b7ae0e12efe0a886b5e",
+    "closed_at": null,
+    "created_at": "2026-12-26T15:03:48.563605Z",
+    "pack": "_specbridge",
+    "panel_ids": [],
+    "protocol": {
+      "baseline_days": 14,
+      "generation_params": {
+        "max_tokens": 700,
+        "station_mcp_context": {
+          "allowed_tools": [
+            "lookup_nsn_or_oem_part"
+          ],
+          "endpoint": "https://nsnbridge.com/mcp",
+          "key_environment": "SPECBRIDGE_API_KEY",
+          "queries": {
+            "specbridge-approvisionnement-1-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-approvisionnement-2-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-approvisionnement-3-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-contractuel-1-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-contractuel-2-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-contractuel-3-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-financier-1-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-financier-2-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-financier-3-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-fournisseur-1-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-fournisseur-2-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-fournisseur-3-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-informationnel-1-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-informationnel-2-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-informationnel-3-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-reglementaire-1-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-reglementaire-2-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-reglementaire-3-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-technique-1-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-technique-2-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-technique-3-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-temporel-1-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-temporel-2-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            },
+            "specbridge-temporel-3-v1": {
+              "arguments": {
+                "query": "6205-2RSJEM"
+              },
+              "tool": "lookup_nsn_or_oem_part"
+            }
+          }
+        },
+        "temperature": 0
+      },
+      "repetitions_per_slot": 3,
+      "series": {
+        "days": 14,
+        "start": "2026-12-26"
+      },
+      "slots": [
+        "15:30:00.000000Z",
+        "18:30:00.000000Z",
+        "21:30:00.000000Z"
+      ]
+    },
+    "provider_models": [
+      {
+        "declared_at": "2026-12-26T00:00:00.000000Z",
+        "deprecated_at": null,
+        "model_requested": "mistral-large-2512",
+        "provider": "mistral"
+      }
+    ],
+    "sentinel_prompt_versions": [
+      "specbridge-technique-1-v1",
+      "specbridge-technique-2-v1",
+      "specbridge-technique-3-v1",
+      "specbridge-financier-1-v1",
+      "specbridge-financier-2-v1",
+      "specbridge-financier-3-v1",
+      "specbridge-reglementaire-1-v1",
+      "specbridge-reglementaire-2-v1",
+      "specbridge-reglementaire-3-v1",
+      "specbridge-approvisionnement-1-v1",
+      "specbridge-approvisionnement-2-v1",
+      "specbridge-approvisionnement-3-v1",
+      "specbridge-fournisseur-1-v1",
+      "specbridge-fournisseur-2-v1",
+      "specbridge-fournisseur-3-v1",
+      "specbridge-contractuel-1-v1",
+      "specbridge-contractuel-2-v1",
+      "specbridge-contractuel-3-v1",
+      "specbridge-informationnel-1-v1",
+      "specbridge-informationnel-2-v1",
+      "specbridge-informationnel-3-v1",
+      "specbridge-temporel-1-v1",
+      "specbridge-temporel-2-v1",
+      "specbridge-temporel-3-v1"
+    ],
+    "supersedes": null
+  }
+}
