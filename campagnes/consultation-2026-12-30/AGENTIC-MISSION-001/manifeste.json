@@ -1,0 +1,20 @@
+{
+  "campagne": "AGENTIC-MISSION-001",
+  "perimetre": "Projection publique des textes et mesures",
+  "coupure": "2026-12-30T09:15:08.349893+00:00",
+  "premiere": "2026-12-28T22:15:38+00:00",
+  "derniere": "2026-12-30T09:14:56+00:00",
+  "fiches": 565,
+  "textes": 565,
+  "avec_question": 565,
+  "avec_mesure": 425,
+  "note": "Les messages de chaque étape sont recomposés avec le workflow gelé et les sorties journalisées des nœuds précédents. Les octets de la requête sur le réseau restent non vérifiés. Les sources brutes du worker restent dans l’édition auditeur.",
+  "fichiers": {
+    "dictionnaire.json": "b1914362e1a412b495e99ffbe842c02c4cd3c4254446c7767dcbb7454af498ec",
+    "exceptions.csv": "527db0f69d49da4b7a3790fc2c8ae29d4ab22e091f980e0c79991686e46032ab",
+    "lire.html": "92467807bd7475565f04f1801950f5155c7717cb7d389c08d078a648e7d02bbc",
+    "observations.jsonl": "459f7be56d0f42622abf5a380b1ddcdb407eaf4bb1985417ff52b7f745e8d00d",
+    "protocole.json": "38a4a5402d743bc0ba365e0034fa80f98271ccc7a3abe7fd56c54f2d9613d369",
+    "synthese.csv": "e61d955fa063e50538a5903ec7d08775ee709fe61a69a80bb090fc5ea6b71daf"
+  }
+}

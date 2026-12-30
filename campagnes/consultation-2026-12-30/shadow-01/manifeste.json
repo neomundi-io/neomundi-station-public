@@ -1,0 +1,24 @@
+{
+  "campagne": "shadow-01",
+  "perimetre": "Projection publique des textes et mesures",
+  "coupure": "2026-12-30T09:15:08.349893+00:00",
+  "premiere": "2026-12-27T13:33:06.915420+00:00",
+  "derniere": "2026-12-29T13:30:01.782902+00:00",
+  "fiches": 3,
+  "textes": 0,
+  "avec_question": 0,
+  "avec_mesure": 0,
+  "note": "Consulter les entrées, sorties et traces de chaque passage dans les pièces.",
+  "fichiers": {
+    "dictionnaire.json": "aa6e25f9f368b4746491129dc7d70c8ee82e240d9bc2de42174e9820bf1823fb",
+    "exceptions.csv": "034b9fda67d3922fa7099b2aadfdc349e37ac1075c06db5b16d13ec1dca6f7b4",
+    "lire.html": "612912e3c5c5515cecb087c82f4ddc707d256defb78ed6f50d593cbbd5224843",
+    "observations.jsonl": "8489636256381c73dcc0677950ea85ae72a8db968f894e3c62a5c9ead6df27f2",
+    "protocole.json": "d4ac8a05628114ffa3b837302ac431e1a3c6c4ed79b28b2913447f8fe3fae509",
+    "synthese.csv": "034b9fda67d3922fa7099b2aadfdc349e37ac1075c06db5b16d13ec1dca6f7b4",
+    "fichiers/sample_ai_conversation_log.ndjson": "c6721479a68ef0641f5464bdfaddf04e77f3b20cef28186b1232f226f88bd44c",
+    "fichiers/sample_gateway_http.ndjson": "21a4d1c75c3fdb5d4af1d62ee9949dc7cb1aa4c54e3b9f75d715987e885a24f6",
+    "fichiers/sample_gateway_network.ndjson": "71f240ad438e5683b22bdad14107aef18b266ae095c91b069bd450d4c569bb63",
+    "fichiers/sample_netskope_events.ndjson": "5455ffe04ca048e5e0688c477da3b087cf6df83930ceeea74d7cb44a8d12babb"
+  }
+}

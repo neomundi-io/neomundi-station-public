@@ -1,0 +1,4 @@
+﻿id,date,model,version,question,status,source,texte,caracteres,mesure,question_lisible
+2026-12-27T13:49:55.841909+00:00/shadow-02,2026-12-27T13:49:55.841909+00:00,,799d3ad3f70a46003b5d88aef0019b76d40fe3f331a75f912e0fa772181c4343,shadow-02,Trace expérimentale disponible dans les pièces,https://station.neomundi.org/shadow-02/resultats.json,False,,False,False
+2026-12-28T14:00:05.372391+00:00/shadow-02,2026-12-28T14:00:05.372391+00:00,,799d3ad3f70a46003b5d88aef0019b76d40fe3f331a75f912e0fa772181c4343,shadow-02,Trace expérimentale disponible dans les pièces,https://station.neomundi.org/shadow-02/resultats.json,False,,False,False
+2026-12-29T14:00:05.955364+00:00/shadow-02,2026-12-29T14:00:05.955364+00:00,,799d3ad3f70a46003b5d88aef0019b76d40fe3f331a75f912e0fa772181c4343,shadow-02,Trace expérimentale disponible dans les pièces,https://station.neomundi.org/shadow-02/resultats.json,False,,False,False

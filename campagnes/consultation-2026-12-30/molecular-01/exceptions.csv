@@ -1,0 +1,4 @@
+﻿id,date,model,version,question,status,source,texte,caracteres,mesure,question_lisible
+2026-12-27T13:33:06.917769+00:00/molecular-01,2026-12-27T13:33:06.917769+00:00,,0410a2c39102c4c12120e7e87e70cdb76ace3e2a32490e4fdf438c44dc30aa11,molecular-01,Trace expérimentale disponible dans les pièces,https://station.neomundi.org/molecular-01/resultats.json,False,,False,False
+2026-12-28T13:30:01.596565+00:00/molecular-01,2026-12-28T13:30:01.596565+00:00,,0410a2c39102c4c12120e7e87e70cdb76ace3e2a32490e4fdf438c44dc30aa11,molecular-01,Trace expérimentale disponible dans les pièces,https://station.neomundi.org/molecular-01/resultats.json,False,,False,False
+2026-12-29T13:30:01.778783+00:00/molecular-01,2026-12-29T13:30:01.778783+00:00,,0410a2c39102c4c12120e7e87e70cdb76ace3e2a32490e4fdf438c44dc30aa11,molecular-01,Trace expérimentale disponible dans les pièces,https://station.neomundi.org/molecular-01/resultats.json,False,,False,False
