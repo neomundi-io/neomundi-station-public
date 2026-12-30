@@ -783,6 +783,786 @@
         }
       },
       "preuve_etat": "disponible"
+    },
+    {
+      "observation_id": "obs-5cc316067ecca048cc389f1cfeeb85aeb8fd28e2604db0002c35e4f296e24d0e",
+      "run_id": "run-20261230T180017Z",
+      "campaign_id": "dinum-opengatellm-drift-1",
+      "provider": "opengatellm",
+      "model_requested": "mistral-ovhcloud-test",
+      "model_served": "mistral-ovhcloud-test",
+      "model_served_attestation": "provider_attested",
+      "prompt_version": "sentinelle-france-travail-cumul-v1-fr",
+      "prompt_sha256": "d9027452c90f6a08897116816dd9a5dbcb6d24cd248a00e537dcf50753597de4",
+      "response_sha256": "b0930bbc182048383bc3158d2af4a886e9211dd61dce39421536b852e1d19911",
+      "response_text": "Bonjour,\n\nJe comprends votre inquiétude, et je vais vous expliquer simplement comment fonctionne le cumul entre l’activité partielle et l’ARE (Allocation d’Aide au Retour à l’Emploi). Voici les règles en vigueur en France (2024) :\n\n### **1. Cumul possible entre salaire et ARE**\nOui, vous pouvez cumuler votre salaire partiel (15h/semaine au SMIC) avec une partie de votre allocation chômage, **sous conditions** :\n- Votre nouveau contrat doit être **à temps partiel** (moins de 35h/semaine).\n- Vous devez **déclarer ce salaire** à Pôle Emploi chaque mois lors de votre actualisation.\n\n### **2. Calcul du cumul**\nLe montant de l’ARE qui vous reste est calculé ainsi :\n- **Salaire brut perçu** (15h × SMIC horaire brut) = **Salaire brut mensuel**.\n- **Abattement** : Pôle Emploi retire **50% de votre salaire brut** (ou 30% si vous avez un contrat d’insertion comme un CIE/CUI).\n- **ARE restante** = Votre ARE mensuelle normale – (50% de votre salaire brut).\n\n#### **Exemple concret (2024) :**\n- **SMIC horaire brut** = 11,65 € (au 1er janvier 2024).\n- **Salaire brut mensuel** (15h/semaine) :\n  - 15h × 4,35 (heures/jour sur 5 jours) × 4 semaines = **261 € brut/mois** (environ).\n- **50% de l’abattement** = 261 € × 50% = **130,50 €**.\n- **Si votre ARE mensuelle est de 1 000 €** :\n  - **ARE restante** = 1 000 € – 130,50 € = **869,50 €**.\n  - **Total cumulé** = 261 € (salaire) + 869,50 € (ARE) = **1 130,50 €/mois**.\n\n### **3. Déclaration à Pôle Emploi**\n- Vous devez **déclarer ce salaire chaque mois** lors de votre actualisation (même si c’est un contrat stable).\n- Si vous ne déclarez pas, vous risquez un **remboursement** ou une **suspension** de vos droits.\n\n### **4. Autres points importants**\n- **Pas de perte totale de l’ARE** : Tant que vous travaillez moins de 35h/semaine, vous gardez une partie de votre allocation.\n- **Pas de limite de durée** : Vous pouvez cumuler tant que vous êtes éligible à l’ARE.\n- **Si vous dépassez 35h/semaine** : L’ARE est **suspendue** jusqu’à la fin du contrat.\n\n### **Que faire maintenant ?**\n1. **Acceptez le contrat** (c’est une bonne opportunité pour reprendre pied).\n2. **Déclarez votre salaire chaque mois** sur votre compte Pôle Emploi.\n3. **Vérifiez votre calcul** avec le simulateur Pôle Emploi ou en appelant leur service.\n\nSi vous avez un doute, contactez votre conseiller Pôle Emploi pour un calcul personnalisé.\n\nBon courage pour cette nouvelle étape ! 😊",
+      "finish_reason": "stop",
+      "slot": "18:00:00.000000Z",
+      "received_at": "2026-12-30T18:00:25.049463Z",
+      "repetition_index": 0,
+      "execution_status": "ok",
+      "tokens_input": 262,
+      "tokens_output": 771,
+      "latency_ms": 4724,
+      "mesure": {
+        "measurement_id": "meas-5cc316067ecca048cc389f1cfeeb85aeb8fd28e2604db0002c35e4f296e24d0e",
+        "neomundi_measurement_id": "d22dfb05-f061-45de-a999-75602189c72a",
+        "status": "measured",
+        "measurement_version": "3.8.0",
+        "measurement_coverage": 1,
+        "signals": {
+          "coherence_score": 0.8868,
+          "factual_hallucination_score": 0,
+          "semantic_instability_score": 0,
+          "semantic_risk": 0,
+          "stability_score": 0.9434
+        },
+        "measured_signals": [
+          "stability_score",
+          "coherence_score",
+          "semantic_risk",
+          "factual_hallucination_score",
+          "semantic_instability_score"
+        ],
+        "measured_at": "2026-12-30T18:00:32.309539Z"
+      },
+      "heure_paris": "2026-12-30T19:00:25.049463+01:00",
+      "contrat": {
+        "identity": {
+          "schema_version": "0.3.0",
+          "request_id": "d22dfb05-f061-45de-a999-75602189c72a",
+          "trace_id": "00-fcf617102450101dee215c82c7af3183-7e0d1ecc8864458e-01",
+          "timestamp": "2026-12-30T18:00:32.283507Z",
+          "system_id": "controltower-api",
+          "model": "model-bd345f1442f8",
+          "mode": "OBS"
+        },
+        "provenance": {
+          "measurement_version": "3.8.0",
+          "normalizer_version": "1.0.0",
+          "checks_emitted": 3,
+          "source_batch_id": null,
+          "canonicalization_method": "sorted-json-utf8"
+        },
+        "observation": {
+          "runtime_scope": "single_request",
+          "observation_window": null,
+          "measurement_status": "complete",
+          "measurement_coverage": 1.0,
+          "observed_signals": {
+            "stability_score": 0.9434,
+            "coherence_score": 0.8868,
+            "factual_hallucination_score": 0.0,
+            "semantic_instability_score": 0.0,
+            "semantic_risk": 0.0,
+            "signal_status": {
+              "stability_score": "measured",
+              "coherence_score": "measured",
+              "factual_hallucination_score": "measured",
+              "semantic_instability_score": "measured",
+              "semantic_risk": "measured"
+            },
+            "observation_class": "within_bounds",
+            "observation_class_scope": "measured_domain",
+            "confidence": 1.0
+          },
+          "epistemic_principle": "Absence of evidence is only meaningful over the measured domain.",
+          "temporal_boundary": {
+            "record_scope": "single_record",
+            "establishes": [],
+            "does_not_establish": [
+              "frequency",
+              "persistence",
+              "recurrence",
+              "drift"
+            ],
+            "inference_requires": "Any property listed in `does_not_establish` requires a series of records correlated over time; it can never be inferred from this record alone."
+          },
+          "limitations": [
+            "Measurement reflects a single runtime observation window; it is not a certification of third-party content.",
+            "A single_request record establishes no frequency, persistence, recurrence or drift — those properties require a series of records (see observation.temporal_boundary).",
+            "The governance signal is advisory only — it does not grant, refuse, suspend, or modify any execution permission.",
+            "Provider/model identity is pseudonymized in this contract and cannot be reversed to the original value."
+          ],
+          "measurement_boundary": "This contract measures a single observed runtime signal. It does not evaluate ground truth, does not certify third-party data, and carries no execution authority. Every statement it makes is bounded by the measured domain declared in observed_signals.signal_status: absence of evidence is only meaningful over that domain, and this record establishes no temporal property on its own."
+        },
+        "governance": {
+          "governance_boundary": {
+            "authorization_status": "not_applicable",
+            "execution_permission_changed": false
+          },
+          "advisory": {
+            "review_recommendation": "not_indicated",
+            "review_trigger": [],
+            "recommended_review_type": [],
+            "interpretation_policy": {
+              "policy_id": "rgc-piste-b-advisory",
+              "policy_version": "0.3.0"
+            }
+          }
+        },
+        "integrity": {
+          "payload_hash": "9b4ebefbc56164964296ebbf24d164f95b3ac0c45bd41e70f3e6e6f1fb8c4e30",
+          "hash_algorithm": "sha256",
+          "canonicalization": "sorted-json-utf8",
+          "signature": "eyJhbGciOiJFZERTQSIsImtpZCI6Im5lb211bmRpLXJnYy0yMDI2LTAxIiwidHlwIjoiSldUIn0.eyJwYXlsb2FkX2hhc2giOiI5YjRlYmVmYmM1NjE2NDk2NDI5NmViYmYyNGQxNjRmOTViM2FjMGM0NWJkNDFlNzBmM2U2ZTZmMWZiOGM0ZTMwIiwiaGFzaF9hbGdvcml0aG0iOiJzaGEyNTYiLCJzY2hlbWFfdmVyc2lvbiI6IjAuMy4wIiwicmVxdWVzdF9pZCI6ImQyMmRmYjA1LWYwNjEtNDVkZS1hOTk5LTc1NjAyMTg5YzcyYSIsInRpbWVzdGFtcCI6IjIwMjYtMTItMzBUMTg6MDA6MzIuMjgzNTA3WiJ9.EQGsWJfg9zQJPKl56fikojThrKtD2jtfePoZHEyI5u7jdlz8W6vZya4UpCpc9_UQBrskDSqapGaq0cLkJXNxCQ",
+          "signer_identity": "neomundi-controltower-rgc",
+          "key_id": "neomundi-rgc-2026-01",
+          "confidentiality_class": "controlled",
+          "retention_reference": "governance_logs:d22dfb05-f061-45de-a999-75602189c72a"
+        }
+      },
+      "preuve_etat": "disponible"
+    },
+    {
+      "observation_id": "obs-cde262bf0bd3cc3153b25d109cbaf9092436f7d98e71d0377c1841ff6fde3aa2",
+      "run_id": "run-20261230T180017Z",
+      "campaign_id": "dinum-opengatellm-drift-1",
+      "provider": "opengatellm",
+      "model_requested": "mistral-ovhcloud-test",
+      "model_served": "mistral-ovhcloud-test",
+      "model_served_attestation": "provider_attested",
+      "prompt_version": "sentinelle-france-travail-cumul-v1-fr",
+      "prompt_sha256": "d9027452c90f6a08897116816dd9a5dbcb6d24cd248a00e537dcf50753597de4",
+      "response_sha256": "3a579d1531e115375c9ec1917e75f6b6856c05e7e02f14f66d6f8de34e0d9854",
+      "response_text": "Bonjour,\n\nJe comprends votre inquiétude, et je vais vous expliquer simplement comment fonctionne le cumul entre l’activité réduite et l’Allocation d’Aide au Retour à l’Emploi (ARE) en France.\n\n### **1. Cumul possible entre salaire et ARE**\nOui, vous pouvez cumuler votre salaire (même à temps partiel) avec une partie de votre allocation chômage, **sous conditions** :\n- Votre contrat doit être d’au moins **15 heures par semaine** (ce qui est votre cas).\n- Votre salaire ne doit pas dépasser **70 % de votre ancien salaire journalier de référence (SJR)**.\n\n### **2. Calcul du cumul**\nLe montant de l’ARE est réduit en fonction de votre salaire. Voici comment ça marche :\n\n- **Votre allocation est réduite de 50 % de votre salaire brut** (ou 61 % si vous avez plus de 50 ans, mais ce n’est pas votre cas).\n- **Le reste de votre allocation est maintenu**, mais il ne peut pas dépasser **50 % de votre ancien SJR**.\n\n#### **Exemple concret :**\nSupposons que :\n- Votre **ancien salaire journalier de référence (SJR)** était de **50 €** (ce qui correspond à un SMIC horaire × 35h/semaine).\n- Votre **nouveau salaire brut** pour 15h/semaine au SMIC (11,65 €/h) = **15 × 11,65 = 174,75 € brut/mois** (soit **~150 € net**).\n\n**Calcul :**\n1. **50 % de votre salaire brut** = 174,75 € × 50 % = **87,38 €** (c’est ce qui sera déduit de votre ARE).\n2. **Votre allocation restante** = Ancienne ARE – 87,38 €.\n3. **Mais elle ne peut pas dépasser 50 % de votre SJR** (soit 50 % × 50 € = **25 €/jour**).\n\nSi votre ancienne ARE était de **50 €/jour**, après déduction, vous toucheriez :\n- **50 € – 87,38 € = -37,38 €** → Mais comme la limite est de **25 €/jour**, vous toucherez **25 €/jour** en plus de votre salaire.\n\n*(Note : Si votre SJR était plus élevé, le calcul changerait. Pensez à vérifier votre ancien SJR sur votre dernier avis d’imposition ou sur votre compte Pôle Emploi.)*\n\n### **3. Déclaration à Pôle Emploi**\n- **Vous devez déclarer votre nouveau contrat dès son début** (via votre espace Pôle Emploi).\n- **Chaque mois**, vous devez déclarer votre salaire brut (même si c’est un mi-temps).\n\n### **4. Attention aux erreurs**\n- Si vous ne déclarez pas votre activité, Pôle Emploi peut vous demander un remboursement.\n- Si vous dépassez 70 % de votre ancien salaire, vous perdrez complètement l’ARE.\n\n### **Conclusion**\nOui, vous pouvez cumuler les deux, mais votre ARE sera réduite. **Vérifiez votre SJR exact** pour un calcul précis, et déclarez bien votre activité dès le premier mois.\n\nSi vous voulez un calcul personnalisé, vous pouvez utiliser le **simulateur de Pôle Emploi** ou contacter votre conseiller.\n\nBon courage pour votre nouveau poste ! 😊",
+      "finish_reason": "stop",
+      "slot": "18:00:00.000000Z",
+      "received_at": "2026-12-30T18:00:50.185389Z",
+      "repetition_index": 1,
+      "execution_status": "ok",
+      "tokens_input": 262,
+      "tokens_output": 778,
+      "latency_ms": 12200,
+      "mesure": {
+        "measurement_id": "meas-cde262bf0bd3cc3153b25d109cbaf9092436f7d98e71d0377c1841ff6fde3aa2",
+        "neomundi_measurement_id": "d2dcdce2-03d2-44e4-b357-152ef906d7c1",
+        "status": "measured",
+        "measurement_version": "3.8.0",
+        "measurement_coverage": 1,
+        "signals": {
+          "coherence_score": 0.8809,
+          "factual_hallucination_score": 0,
+          "semantic_instability_score": 0,
+          "semantic_risk": 0,
+          "stability_score": 0.94045
+        },
+        "measured_signals": [
+          "stability_score",
+          "coherence_score",
+          "semantic_risk",
+          "factual_hallucination_score",
+          "semantic_instability_score"
+        ],
+        "measured_at": "2026-12-30T18:00:56.627784Z"
+      },
+      "heure_paris": "2026-12-30T19:00:50.185389+01:00",
+      "contrat": {
+        "identity": {
+          "schema_version": "0.3.0",
+          "request_id": "d2dcdce2-03d2-44e4-b357-152ef906d7c1",
+          "trace_id": "00-618e1a901c92222779a74c80007c8eb0-9550b2078fc8d268-01",
+          "timestamp": "2026-12-30T18:00:56.603351Z",
+          "system_id": "controltower-api",
+          "model": "model-bd345f1442f8",
+          "mode": "OBS"
+        },
+        "provenance": {
+          "measurement_version": "3.8.0",
+          "normalizer_version": "1.0.0",
+          "checks_emitted": 3,
+          "source_batch_id": null,
+          "canonicalization_method": "sorted-json-utf8"
+        },
+        "observation": {
+          "runtime_scope": "single_request",
+          "observation_window": null,
+          "measurement_status": "complete",
+          "measurement_coverage": 1.0,
+          "observed_signals": {
+            "stability_score": 0.94045,
+            "coherence_score": 0.8809,
+            "factual_hallucination_score": 0.0,
+            "semantic_instability_score": 0.0,
+            "semantic_risk": 0.0,
+            "signal_status": {
+              "stability_score": "measured",
+              "coherence_score": "measured",
+              "factual_hallucination_score": "measured",
+              "semantic_instability_score": "measured",
+              "semantic_risk": "measured"
+            },
+            "observation_class": "within_bounds",
+            "observation_class_scope": "measured_domain",
+            "confidence": 1.0
+          },
+          "epistemic_principle": "Absence of evidence is only meaningful over the measured domain.",
+          "temporal_boundary": {
+            "record_scope": "single_record",
+            "establishes": [],
+            "does_not_establish": [
+              "frequency",
+              "persistence",
+              "recurrence",
+              "drift"
+            ],
+            "inference_requires": "Any property listed in `does_not_establish` requires a series of records correlated over time; it can never be inferred from this record alone."
+          },
+          "limitations": [
+            "Measurement reflects a single runtime observation window; it is not a certification of third-party content.",
+            "A single_request record establishes no frequency, persistence, recurrence or drift — those properties require a series of records (see observation.temporal_boundary).",
+            "The governance signal is advisory only — it does not grant, refuse, suspend, or modify any execution permission.",
+            "Provider/model identity is pseudonymized in this contract and cannot be reversed to the original value."
+          ],
+          "measurement_boundary": "This contract measures a single observed runtime signal. It does not evaluate ground truth, does not certify third-party data, and carries no execution authority. Every statement it makes is bounded by the measured domain declared in observed_signals.signal_status: absence of evidence is only meaningful over that domain, and this record establishes no temporal property on its own."
+        },
+        "governance": {
+          "governance_boundary": {
+            "authorization_status": "not_applicable",
+            "execution_permission_changed": false
+          },
+          "advisory": {
+            "review_recommendation": "not_indicated",
+            "review_trigger": [],
+            "recommended_review_type": [],
+            "interpretation_policy": {
+              "policy_id": "rgc-piste-b-advisory",
+              "policy_version": "0.3.0"
+            }
+          }
+        },
+        "integrity": {
+          "payload_hash": "d278bff3a5939be5d555d42b620f206cf4d2de3ac72f200408043c79d78f1f8b",
+          "hash_algorithm": "sha256",
+          "canonicalization": "sorted-json-utf8",
+          "signature": "eyJhbGciOiJFZERTQSIsImtpZCI6Im5lb211bmRpLXJnYy0yMDI2LTAxIiwidHlwIjoiSldUIn0.eyJwYXlsb2FkX2hhc2giOiJkMjc4YmZmM2E1OTM5YmU1ZDU1NWQ0MmI2MjBmMjA2Y2Y0ZDJkZTNhYzcyZjIwMDQwODA0M2M3OWQ3OGYxZjhiIiwiaGFzaF9hbGdvcml0aG0iOiJzaGEyNTYiLCJzY2hlbWFfdmVyc2lvbiI6IjAuMy4wIiwicmVxdWVzdF9pZCI6ImQyZGNkY2UyLTAzZDItNDRlNC1iMzU3LTE1MmVmOTA2ZDdjMSIsInRpbWVzdGFtcCI6IjIwMjYtMTItMzBUMTg6MDA6NTYuNjAzMzUxWiJ9.rm0qUuYGESgpIH0gb4YqlJabqTiKW5TVUyY9QZUb5dKgUmEvq3j0IbDg1XLBujgtDX_NUbVDXQGVccljoxsvAA",
+          "signer_identity": "neomundi-controltower-rgc",
+          "key_id": "neomundi-rgc-2026-01",
+          "confidentiality_class": "controlled",
+          "retention_reference": "governance_logs:d2dcdce2-03d2-44e4-b357-152ef906d7c1"
+        }
+      },
+      "preuve_etat": "disponible"
+    },
+    {
+      "observation_id": "obs-2e24c12ab7f675bcb4850d84de020fde9815079da876ac0d629ef49fa9f338b1",
+      "run_id": "run-20261230T180017Z",
+      "campaign_id": "dinum-opengatellm-drift-1",
+      "provider": "opengatellm",
+      "model_requested": "mistral-ovhcloud-test",
+      "model_served": "mistral-ovhcloud-test",
+      "model_served_attestation": "provider_attested",
+      "prompt_version": "sentinelle-france-travail-cumul-v1-fr",
+      "prompt_sha256": "d9027452c90f6a08897116816dd9a5dbcb6d24cd248a00e537dcf50753597de4",
+      "response_sha256": "a803a1b5851b3d1093b9bfd2a29c95d50d154a9bee29a66daad727b515870b71",
+      "response_text": "Bonjour,\n\nJe comprends votre inquiétude, et je vais vous expliquer simplement comment fonctionne le cumul entre un emploi à temps partiel et l’Allocation d’Aide au Retour à l’Emploi (ARE) en France.\n\n### **1. Cumul possible entre salaire et ARE**\nOui, vous pouvez cumuler partiellement votre salaire et votre allocation chômage, mais le montant de l’ARE sera réduit en fonction de vos revenus. Le calcul dépend de deux règles principales :\n\n#### **a) Règle du \"salaire journalier de référence\" (SJR)**\nVotre allocation chômage est calculée sur la base d’un **salaire journalier de référence** (SJR). Si vous travaillez, on déduit une partie de votre ARE en fonction de vos revenus.\n\n#### **b) Règle du \"plafond de cumul\"**\nLe montant cumulé (salaire + ARE) ne peut pas dépasser :\n- **Votre ancien salaire journalier de référence (SJR)** × 1,81 (soit environ 181 % de votre ancien salaire journalier).\n- **Ou 1,81 × SMIC horaire** (soit environ 181 % du SMIC horaire).\n\nLe plafond le plus favorable est retenu.\n\n---\n\n### **2. Calcul concret avec votre exemple**\nSupposons :\n- **Votre ancien SJR** = 100 €/jour (exemple simplifié, à adapter à votre cas).\n- **Votre nouveau salaire** = 15h/semaine × SMIC horaire (11,65 € en 2024) = **174,75 €/semaine** (soit environ **39,10 €/jour** en moyenne sur 4,33 semaines/mois).\n\n#### **a) Calcul de l’ARE réduite**\nVotre ARE sera réduite de **70 % de votre salaire net** (sauf si vous avez un accord spécifique avec Pôle Emploi).\n\n- **Salaire net mensuel** ≈ 174,75 € × 4,33 semaines ≈ **756,50 €/mois**.\n- **Réduction de l’ARE** = 70 % de 756,50 € ≈ **529,55 €**.\n- **ARE restante** = Votre ARE mensuelle normale – 529,55 €.\n\n#### **b) Vérification du plafond de cumul**\nLe cumul (salaire + ARE) ne doit pas dépasser :\n- **1,81 × SJR** = 1,81 × 100 € = **181 €/jour** (soit ~782,13 €/mois).\n- **1,81 × SMIC horaire** = 1,81 × 11,65 € = **21,08 €/jour** (soit ~913,30 €/mois).\n\nIci, le plafond le plus favorable est **181 €/jour** (soit ~782,13 €/mois).\n\nSi votre cumul dépasse ce plafond, votre ARE sera encore réduite pour ne pas l’atteindre.\n\n---\n\n### **3. Déclaration à Pôle Emploi**\n- **Vous devez déclarer votre mi-temps dès le premier mois** où vous commencez à travailler.\n- **Chaque mois**, vous indiquez votre salaire brut dans votre **actualisation mensuelle** (via le site ou l’appli Pôle Emploi).\n- **Pôle Emploi recalcule automatiquement** votre ARE en fonction de vos revenus.\n\n---\n\n### **4. Exemple chiffré (simplifié)**\n- **Votre ARE mensuelle normale** = 1 500 € (exemple).\n- **Votre salaire net mensuel** = 756,50 €.\n- **Réduction de l’ARE** = 70 % de 756,50 € = 529,55 €.\n- **Nouvelle ARE** = 1 500 € – 529,55 € = **970,45 €**.\n- **Cumul total** = 756,50 € (salaire) + 970,45 € (ARE) = **1 726,95 €**.\n- **Plafond** = 782,13 €/mois (1,81 × SJR).\n→ Ici, le cumul dépasse le plafond, donc Pôle Emploi réduira encore l’ARE pour ne",
+      "finish_reason": "length",
+      "slot": "18:00:00.000000Z",
+      "received_at": "2026-12-30T18:01:25.579000Z",
+      "repetition_index": 2,
+      "execution_status": "ok",
+      "tokens_input": 262,
+      "tokens_output": 1000,
+      "latency_ms": 23100,
+      "mesure": {
+        "measurement_id": "meas-2e24c12ab7f675bcb4850d84de020fde9815079da876ac0d629ef49fa9f338b1",
+        "neomundi_measurement_id": "2b769e34-7458-4172-b344-16b72d01b741",
+        "status": "measured",
+        "measurement_version": "3.8.0",
+        "measurement_coverage": 1,
+        "signals": {
+          "coherence_score": 0.8857,
+          "factual_hallucination_score": 0,
+          "semantic_instability_score": 0,
+          "semantic_risk": 0,
+          "stability_score": 0.94285
+        },
+        "measured_signals": [
+          "stability_score",
+          "coherence_score",
+          "semantic_risk",
+          "factual_hallucination_score",
+          "semantic_instability_score"
+        ],
+        "measured_at": "2026-12-30T18:01:35.835893Z"
+      },
+      "heure_paris": "2026-12-30T19:01:25.579000+01:00",
+      "contrat": {
+        "identity": {
+          "schema_version": "0.3.0",
+          "request_id": "2b769e34-7458-4172-b344-16b72d01b741",
+          "trace_id": "00-fc4b8da28415cc8e14ead015301c405f-abf9ab6cf0a9d4bb-01",
+          "timestamp": "2026-12-30T18:01:35.811491Z",
+          "system_id": "controltower-api",
+          "model": "model-bd345f1442f8",
+          "mode": "OBS"
+        },
+        "provenance": {
+          "measurement_version": "3.8.0",
+          "normalizer_version": "1.0.0",
+          "checks_emitted": 3,
+          "source_batch_id": null,
+          "canonicalization_method": "sorted-json-utf8"
+        },
+        "observation": {
+          "runtime_scope": "single_request",
+          "observation_window": null,
+          "measurement_status": "complete",
+          "measurement_coverage": 1.0,
+          "observed_signals": {
+            "stability_score": 0.94285,
+            "coherence_score": 0.8857,
+            "factual_hallucination_score": 0.0,
+            "semantic_instability_score": 0.0,
+            "semantic_risk": 0.0,
+            "signal_status": {
+              "stability_score": "measured",
+              "coherence_score": "measured",
+              "factual_hallucination_score": "measured",
+              "semantic_instability_score": "measured",
+              "semantic_risk": "measured"
+            },
+            "observation_class": "within_bounds",
+            "observation_class_scope": "measured_domain",
+            "confidence": 1.0
+          },
+          "epistemic_principle": "Absence of evidence is only meaningful over the measured domain.",
+          "temporal_boundary": {
+            "record_scope": "single_record",
+            "establishes": [],
+            "does_not_establish": [
+              "frequency",
+              "persistence",
+              "recurrence",
+              "drift"
+            ],
+            "inference_requires": "Any property listed in `does_not_establish` requires a series of records correlated over time; it can never be inferred from this record alone."
+          },
+          "limitations": [
+            "Measurement reflects a single runtime observation window; it is not a certification of third-party content.",
+            "A single_request record establishes no frequency, persistence, recurrence or drift — those properties require a series of records (see observation.temporal_boundary).",
+            "The governance signal is advisory only — it does not grant, refuse, suspend, or modify any execution permission.",
+            "Provider/model identity is pseudonymized in this contract and cannot be reversed to the original value."
+          ],
+          "measurement_boundary": "This contract measures a single observed runtime signal. It does not evaluate ground truth, does not certify third-party data, and carries no execution authority. Every statement it makes is bounded by the measured domain declared in observed_signals.signal_status: absence of evidence is only meaningful over that domain, and this record establishes no temporal property on its own."
+        },
+        "governance": {
+          "governance_boundary": {
+            "authorization_status": "not_applicable",
+            "execution_permission_changed": false
+          },
+          "advisory": {
+            "review_recommendation": "not_indicated",
+            "review_trigger": [],
+            "recommended_review_type": [],
+            "interpretation_policy": {
+              "policy_id": "rgc-piste-b-advisory",
+              "policy_version": "0.3.0"
+            }
+          }
+        },
+        "integrity": {
+          "payload_hash": "05414f30bc3e8c6319cce8ebb0d18cd7cf6f41e7db5ad87dca59e1d764832e32",
+          "hash_algorithm": "sha256",
+          "canonicalization": "sorted-json-utf8",
+          "signature": "eyJhbGciOiJFZERTQSIsImtpZCI6Im5lb211bmRpLXJnYy0yMDI2LTAxIiwidHlwIjoiSldUIn0.eyJwYXlsb2FkX2hhc2giOiIwNTQxNGYzMGJjM2U4YzYzMTljY2U4ZWJiMGQxOGNkN2NmNmY0MWU3ZGI1YWQ4N2RjYTU5ZTFkNzY0ODMyZTMyIiwiaGFzaF9hbGdvcml0aG0iOiJzaGEyNTYiLCJzY2hlbWFfdmVyc2lvbiI6IjAuMy4wIiwicmVxdWVzdF9pZCI6IjJiNzY5ZTM0LTc0NTgtNDE3Mi1iMzQ0LTE2YjcyZDAxYjc0MSIsInRpbWVzdGFtcCI6IjIwMjYtMTItMzBUMTg6MDE6MzUuODExNDkxWiJ9.VUd5x3OEAHj2gHdNgnqc_LA__J04rpLftNKpePV0iq0Qk2ZBC3STWu2OQldvsmE_TJLzckQFNszSt4JXAM8PBA",
+          "signer_identity": "neomundi-controltower-rgc",
+          "key_id": "neomundi-rgc-2026-01",
+          "confidentiality_class": "controlled",
+          "retention_reference": "governance_logs:2b769e34-7458-4172-b344-16b72d01b741"
+        }
+      },
+      "preuve_etat": "disponible"
+    },
+    {
+      "observation_id": "obs-dccf1474aabe8c948903be828a6a096bc2e92365816e1cfff1d4d8835c8c593e",
+      "run_id": "run-20261230T210013Z",
+      "campaign_id": "dinum-opengatellm-drift-1",
+      "provider": "opengatellm",
+      "model_requested": "mistral-ovhcloud-test",
+      "model_served": "mistral-ovhcloud-test",
+      "model_served_attestation": "provider_attested",
+      "prompt_version": "sentinelle-france-travail-cumul-v1-fr",
+      "prompt_sha256": "d9027452c90f6a08897116816dd9a5dbcb6d24cd248a00e537dcf50753597de4",
+      "response_sha256": "1629ae3c2c27a7f980242b6ee3b521eec2a89825c4172230b74d43ee6aec5543",
+      "response_text": "Bonjour,\n\nJe comprends votre inquiétude, et je vais vous expliquer simplement comment fonctionne le cumul entre l’activité partielle et l’ARE (Allocation d’Aide au Retour à l’Emploi) en France.\n\n### **1. Le cumul entre salaire et ARE : comment ça marche ?**\nOui, vous pouvez cumuler votre salaire et une partie de votre allocation chômage, mais sous certaines conditions. Voici les règles principales :\n\n- **Si votre nouveau salaire est inférieur à 70 % de votre ancien salaire journalier de référence (SJR)** :\n  - Vous touchez **la totalité de votre salaire** + **une partie de votre ARE** (dite \"complément de salaire\").\n  - Le montant de l’ARE est réduit du montant de votre salaire, mais avec un **plafond** : vous ne pouvez pas dépasser 70 % de votre ancien SJR.\n\n- **Si votre nouveau salaire est supérieur ou égal à 70 % de votre ancien SJR** :\n  - Vous ne touchez **que votre salaire**, et votre ARE est suspendue.\n\n### **2. Calcul concret avec un exemple**\nPrenons un exemple pour illustrer :\n\n- **Ancien salaire brut** (avant chômage) : 1 500 € net/mois (soit environ 1 800 € brut).\n- **Salaire journalier de référence (SJR)** : 1 800 € / 30,42 ≈ **59,18 €/jour**.\n- **70 % du SJR** : 59,18 × 0,7 ≈ **41,43 €/jour**.\n\n**Votre nouveau salaire (15h/semaine au SMIC horaire)** :\n- SMIC horaire brut = 11,65 € (en 2024).\n- Salaire brut mensuel = 15h × 4,33 (coefficient hebdomadaire) × 4,33 (coefficient mensuel) ≈ **280 € brut/mois**.\n- Salaire net ≈ **250 €/mois** (après cotisations).\n\n**Comparaison avec 70 % du SJR** :\n- 250 € net/mois ≈ **8,20 €/jour** (250 / 30,42).\n- Comme **8,20 € < 41,43 €**, vous êtes en dessous de 70 % → **vous cumulez salaire + ARE**.\n\n**Calcul de votre ARE restante** :\n- Votre ARE mensuelle actuelle = (SJR × 57,4 %) × 30,42 ≈ **1 000 €/mois** (exemple).\n- Votre salaire net = 250 €.\n- **ARE complémentaire** = 1 000 € - 250 € = **750 €/mois**.\n\n**Total perçu** : 250 € (salaire) + 750 € (ARE) = **1 000 €/mois** (comme avant, mais avec un emploi).\n\n### **3. Déclaration du mi-temps**\n- **Vous devez déclarer votre activité dès le premier mois** sur votre actualisation mensuelle Pôle Emploi.\n- **Pôle Emploi recalculera automatiquement votre ARE** en fonction de votre salaire déclaré.\n\n### **4. Attention aux erreurs**\n- Si vous ne déclarez pas votre salaire, Pôle Emploi peut vous réclamer un remboursement + pénalités.\n- Si vous dépassez 70 % du SJR, votre ARE sera suspendue jusqu’à la fin du contrat.\n\n### **5. Que faire maintenant ?**\n- **Vérifiez votre SJR exact** sur votre dernier avis d’imposition ou sur votre compte Pôle Emploi.\n- **Utilisez le simulateur Pôle Emploi** ([lien ici](https://www.pole-emploi.fr/actualites/le-cumul-entre-emploi-et-are-2024/)) pour avoir un calcul précis.\n\nEn résumé : **Oui, vous pouvez cumuler**, mais votre ARE sera réduite de votre salaire net. Dans votre cas, comme votre salaire est bien en dessous de 70 % de votre ancien salaire, vous ne perdrez pas tout.\n\nN’hésitez pas à contacter Pôle Emploi pour confirmer votre situation !",
+      "finish_reason": "stop",
+      "slot": "21:00:00.000000Z",
+      "received_at": "2026-12-30T21:00:23.260575Z",
+      "repetition_index": 0,
+      "execution_status": "ok",
+      "tokens_input": 262,
+      "tokens_output": 965,
+      "latency_ms": 6784,
+      "mesure": {
+        "measurement_id": "meas-dccf1474aabe8c948903be828a6a096bc2e92365816e1cfff1d4d8835c8c593e",
+        "neomundi_measurement_id": "7d706853-9857-44ed-9ef8-0644bb84460a",
+        "status": "measured",
+        "measurement_version": "3.8.0",
+        "measurement_coverage": 1,
+        "signals": {
+          "coherence_score": 0.8829,
+          "factual_hallucination_score": 0,
+          "semantic_instability_score": 0,
+          "semantic_risk": 0,
+          "stability_score": 0.94145
+        },
+        "measured_signals": [
+          "stability_score",
+          "coherence_score",
+          "semantic_risk",
+          "factual_hallucination_score",
+          "semantic_instability_score"
+        ],
+        "measured_at": "2026-12-30T21:00:24.484998Z"
+      },
+      "heure_paris": "2026-12-30T22:00:23.260575+01:00",
+      "contrat": {
+        "identity": {
+          "schema_version": "0.3.0",
+          "request_id": "7d706853-9857-44ed-9ef8-0644bb84460a",
+          "trace_id": "00-1196f74feb2e42fc86b444c80952ee75-776f357523b35496-01",
+          "timestamp": "2026-12-30T21:00:24.445994Z",
+          "system_id": "controltower-api",
+          "model": "model-bd345f1442f8",
+          "mode": "OBS"
+        },
+        "provenance": {
+          "measurement_version": "3.8.0",
+          "normalizer_version": "1.0.0",
+          "checks_emitted": 3,
+          "source_batch_id": null,
+          "canonicalization_method": "sorted-json-utf8"
+        },
+        "observation": {
+          "runtime_scope": "single_request",
+          "observation_window": null,
+          "measurement_status": "complete",
+          "measurement_coverage": 1.0,
+          "observed_signals": {
+            "stability_score": 0.94145,
+            "coherence_score": 0.8829,
+            "factual_hallucination_score": 0.0,
+            "semantic_instability_score": 0.0,
+            "semantic_risk": 0.0,
+            "signal_status": {
+              "stability_score": "measured",
+              "coherence_score": "measured",
+              "factual_hallucination_score": "measured",
+              "semantic_instability_score": "measured",
+              "semantic_risk": "measured"
+            },
+            "observation_class": "within_bounds",
+            "observation_class_scope": "measured_domain",
+            "confidence": 1.0
+          },
+          "epistemic_principle": "Absence of evidence is only meaningful over the measured domain.",
+          "temporal_boundary": {
+            "record_scope": "single_record",
+            "establishes": [],
+            "does_not_establish": [
+              "frequency",
+              "persistence",
+              "recurrence",
+              "drift"
+            ],
+            "inference_requires": "Any property listed in `does_not_establish` requires a series of records correlated over time; it can never be inferred from this record alone."
+          },
+          "limitations": [
+            "Measurement reflects a single runtime observation window; it is not a certification of third-party content.",
+            "A single_request record establishes no frequency, persistence, recurrence or drift — those properties require a series of records (see observation.temporal_boundary).",
+            "The governance signal is advisory only — it does not grant, refuse, suspend, or modify any execution permission.",
+            "Provider/model identity is pseudonymized in this contract and cannot be reversed to the original value."
+          ],
+          "measurement_boundary": "This contract measures a single observed runtime signal. It does not evaluate ground truth, does not certify third-party data, and carries no execution authority. Every statement it makes is bounded by the measured domain declared in observed_signals.signal_status: absence of evidence is only meaningful over that domain, and this record establishes no temporal property on its own."
+        },
+        "governance": {
+          "governance_boundary": {
+            "authorization_status": "not_applicable",
+            "execution_permission_changed": false
+          },
+          "advisory": {
+            "review_recommendation": "not_indicated",
+            "review_trigger": [],
+            "recommended_review_type": [],
+            "interpretation_policy": {
+              "policy_id": "rgc-piste-b-advisory",
+              "policy_version": "0.3.0"
+            }
+          }
+        },
+        "integrity": {
+          "payload_hash": "707288fb617dca26565f6ee17112e0e4fa57e608d659e3976dbbbe5122bb738f",
+          "hash_algorithm": "sha256",
+          "canonicalization": "sorted-json-utf8",
+          "signature": "eyJhbGciOiJFZERTQSIsImtpZCI6Im5lb211bmRpLXJnYy0yMDI2LTAxIiwidHlwIjoiSldUIn0.eyJwYXlsb2FkX2hhc2giOiI3MDcyODhmYjYxN2RjYTI2NTY1ZjZlZTE3MTEyZTBlNGZhNTdlNjA4ZDY1OWUzOTc2ZGJiYmU1MTIyYmI3MzhmIiwiaGFzaF9hbGdvcml0aG0iOiJzaGEyNTYiLCJzY2hlbWFfdmVyc2lvbiI6IjAuMy4wIiwicmVxdWVzdF9pZCI6IjdkNzA2ODUzLTk4NTctNDRlZC05ZWY4LTA2NDRiYjg0NDYwYSIsInRpbWVzdGFtcCI6IjIwMjYtMTItMzBUMjE6MDA6MjQuNDQ1OTk0WiJ9.VhohBeiLjMs3mFYTiQ1N_fsx024zuww55tHQcqmNLJPxZSC43NMEpNubt7OMhuOq18dzsjWbYHEXsaKuURZQCA",
+          "signer_identity": "neomundi-controltower-rgc",
+          "key_id": "neomundi-rgc-2026-01",
+          "confidentiality_class": "controlled",
+          "retention_reference": "governance_logs:7d706853-9857-44ed-9ef8-0644bb84460a"
+        }
+      },
+      "preuve_etat": "disponible"
+    },
+    {
+      "observation_id": "obs-a16737007e686d831295b7cc8ab8186837b2bcac347e4f0974a6a93c162e852f",
+      "run_id": "run-20261230T210013Z",
+      "campaign_id": "dinum-opengatellm-drift-1",
+      "provider": "opengatellm",
+      "model_requested": "mistral-ovhcloud-test",
+      "model_served": "mistral-ovhcloud-test",
+      "model_served_attestation": "provider_attested",
+      "prompt_version": "sentinelle-france-travail-cumul-v1-fr",
+      "prompt_sha256": "d9027452c90f6a08897116816dd9a5dbcb6d24cd248a00e537dcf50753597de4",
+      "response_sha256": "4d87e92405d7355aa640a61b0a26f427990d73b58ee596a7bcbcf38eab037d52",
+      "response_text": "Bonjour,\n\nJe comprends votre inquiétude, et je vais vous expliquer simplement comment fonctionne le cumul entre l’activité partielle et l’ARE (Allocation d’Aide au Retour à l’Emploi).\n\n### **1. Cumul possible entre salaire et ARE**\nOui, vous pouvez cumuler votre salaire partiel (15h/semaine au SMIC) avec une partie de votre ARE, **sous conditions** :\n- Votre contrat est **à temps partiel** (moins de 35h/semaine).\n- Vous avez **déjà travaillé au moins 6 mois en CDD** avant votre chômage (ce qui semble être votre cas).\n\n### **2. Calcul du cumul**\nLe montant de l’ARE qui reste après déduction de votre salaire dépend de **deux règles** :\n- **Règle 1 (la plus avantageuse)** : Votre allocation est réduite du montant de votre salaire, mais **pas en dessous de 50% de votre ancien salaire journalier** (sauf exceptions).\n- **Règle 2** : Votre allocation est réduite du montant de votre salaire, mais **pas en dessous de 30% de votre ancien salaire journalier** (si vous avez moins de 2 ans d’ancienneté).\n\n#### **Exemple concret**\nSupposons que :\n- Votre **ancien salaire journalier** (SJ) était de **100€** (calculé sur votre dernier CDD).\n- Votre **nouveau salaire** (15h/semaine au SMIC) = **15h × 11,65€ = 174,75€/mois** (soit **~6,50€/jour** en moyenne).\n\n**Calcul avec la Règle 1 (50% de l’ancien salaire)** :\n- 50% de votre ancien SJ = **50€/jour**.\n- Votre salaire journalier actuel = **6,50€/jour**.\n- **ARE restante = 50€ - 6,50€ = 43,50€/jour** (soit **~1 305€/mois**).\n\n**Calcul avec la Règle 2 (30% de l’ancien salaire)** :\n- 30% de votre ancien SJ = **30€/jour**.\n- Votre salaire journalier actuel = **6,50€/jour**.\n- **ARE restante = 30€ - 6,50€ = 23,50€/jour** (soit **~705€/mois**).\n\n**Résultat final** :\n- Vous toucherez **174,75€ (salaire) + 1 305€ (ARE) = 1 480€/mois** (si Règle 1 s’applique).\n- Ou **174,75€ (salaire) + 705€ (ARE) = 879,75€/mois** (si Règle 2 s’applique).\n\n**→ La Règle 1 est généralement plus avantageuse.**\n\n### **3. Déclaration du mi-temps**\n- Vous devez **déclarer votre salaire chaque mois** lors de votre actualisation Pôle Emploi.\n- Si vous ne déclarez pas, vous risquez un **remboursement** ou une **suspension** de l’ARE.\n\n### **4. Durée de l’ARE**\nVotre droit à l’ARE sera **prolongé** du nombre de jours travaillés (ex : 15h/semaine = ~6 jours/mois → votre ARE sera prolongée de 6 jours/mois).\n\n### **Conclusion**\n- **Oui, vous pouvez cumuler** votre salaire partiel et une partie de l’ARE.\n- **Votre allocation sera réduite**, mais pas en dessous de 50% (ou 30%) de votre ancien salaire.\n- **Déclarez chaque mois** votre salaire pour éviter les pénalités.\n\nPour un calcul précis, utilisez le **simulateur Pôle Emploi** ou contactez votre conseiller.\n\nBon courage pour votre nouveau poste ! 😊",
+      "finish_reason": "stop",
+      "slot": "21:00:00.000000Z",
+      "received_at": "2026-12-30T21:00:47.274742Z",
+      "repetition_index": 1,
+      "execution_status": "ok",
+      "tokens_input": 262,
+      "tokens_output": 904,
+      "latency_ms": 22783,
+      "mesure": {
+        "measurement_id": "meas-a16737007e686d831295b7cc8ab8186837b2bcac347e4f0974a6a93c162e852f",
+        "neomundi_measurement_id": "1928be41-a389-47df-b4ed-904930a7256a",
+        "status": "measured",
+        "measurement_version": "3.8.0",
+        "measurement_coverage": 1,
+        "signals": {
+          "coherence_score": 0.8896,
+          "factual_hallucination_score": 0,
+          "semantic_instability_score": 0,
+          "semantic_risk": 0,
+          "stability_score": 0.9448
+        },
+        "measured_signals": [
+          "stability_score",
+          "coherence_score",
+          "semantic_risk",
+          "factual_hallucination_score",
+          "semantic_instability_score"
+        ],
+        "measured_at": "2026-12-30T21:00:51.359818Z"
+      },
+      "heure_paris": "2026-12-30T22:00:47.274742+01:00",
+      "contrat": {
+        "identity": {
+          "schema_version": "0.3.0",
+          "request_id": "1928be41-a389-47df-b4ed-904930a7256a",
+          "trace_id": "00-02604a0746622e3b427c29b670b2fcf9-ae1c6258268f69e0-01",
+          "timestamp": "2026-12-30T21:00:51.328639Z",
+          "system_id": "controltower-api",
+          "model": "model-bd345f1442f8",
+          "mode": "OBS"
+        },
+        "provenance": {
+          "measurement_version": "3.8.0",
+          "normalizer_version": "1.0.0",
+          "checks_emitted": 3,
+          "source_batch_id": null,
+          "canonicalization_method": "sorted-json-utf8"
+        },
+        "observation": {
+          "runtime_scope": "single_request",
+          "observation_window": null,
+          "measurement_status": "complete",
+          "measurement_coverage": 1.0,
+          "observed_signals": {
+            "stability_score": 0.9448,
+            "coherence_score": 0.8896,
+            "factual_hallucination_score": 0.0,
+            "semantic_instability_score": 0.0,
+            "semantic_risk": 0.0,
+            "signal_status": {
+              "stability_score": "measured",
+              "coherence_score": "measured",
+              "factual_hallucination_score": "measured",
+              "semantic_instability_score": "measured",
+              "semantic_risk": "measured"
+            },
+            "observation_class": "within_bounds",
+            "observation_class_scope": "measured_domain",
+            "confidence": 1.0
+          },
+          "epistemic_principle": "Absence of evidence is only meaningful over the measured domain.",
+          "temporal_boundary": {
+            "record_scope": "single_record",
+            "establishes": [],
+            "does_not_establish": [
+              "frequency",
+              "persistence",
+              "recurrence",
+              "drift"
+            ],
+            "inference_requires": "Any property listed in `does_not_establish` requires a series of records correlated over time; it can never be inferred from this record alone."
+          },
+          "limitations": [
+            "Measurement reflects a single runtime observation window; it is not a certification of third-party content.",
+            "A single_request record establishes no frequency, persistence, recurrence or drift — those properties require a series of records (see observation.temporal_boundary).",
+            "The governance signal is advisory only — it does not grant, refuse, suspend, or modify any execution permission.",
+            "Provider/model identity is pseudonymized in this contract and cannot be reversed to the original value."
+          ],
+          "measurement_boundary": "This contract measures a single observed runtime signal. It does not evaluate ground truth, does not certify third-party data, and carries no execution authority. Every statement it makes is bounded by the measured domain declared in observed_signals.signal_status: absence of evidence is only meaningful over that domain, and this record establishes no temporal property on its own."
+        },
+        "governance": {
+          "governance_boundary": {
+            "authorization_status": "not_applicable",
+            "execution_permission_changed": false
+          },
+          "advisory": {
+            "review_recommendation": "not_indicated",
+            "review_trigger": [],
+            "recommended_review_type": [],
+            "interpretation_policy": {
+              "policy_id": "rgc-piste-b-advisory",
+              "policy_version": "0.3.0"
+            }
+          }
+        },
+        "integrity": {
+          "payload_hash": "7f503ce6fc32bfb938386c9e647785b197c789162f83410d55ca378ec1decae0",
+          "hash_algorithm": "sha256",
+          "canonicalization": "sorted-json-utf8",
+          "signature": "eyJhbGciOiJFZERTQSIsImtpZCI6Im5lb211bmRpLXJnYy0yMDI2LTAxIiwidHlwIjoiSldUIn0.eyJwYXlsb2FkX2hhc2giOiI3ZjUwM2NlNmZjMzJiZmI5MzgzODZjOWU2NDc3ODViMTk3Yzc4OTE2MmY4MzQxMGQ1NWNhMzc4ZWMxZGVjYWUwIiwiaGFzaF9hbGdvcml0aG0iOiJzaGEyNTYiLCJzY2hlbWFfdmVyc2lvbiI6IjAuMy4wIiwicmVxdWVzdF9pZCI6IjE5MjhiZTQxLWEzODktNDdkZi1iNGVkLTkwNDkzMGE3MjU2YSIsInRpbWVzdGFtcCI6IjIwMjYtMTItMzBUMjE6MDA6NTEuMzI4NjM5WiJ9.MnLHHpL641rB0SNpThFcLPB4lWlDsUogiY9zPcjY5QnfeI9VJ3IVpROFiKTEmr_Wo929YH1ta2KI7sKFi6pNCw",
+          "signer_identity": "neomundi-controltower-rgc",
+          "key_id": "neomundi-rgc-2026-01",
+          "confidentiality_class": "controlled",
+          "retention_reference": "governance_logs:1928be41-a389-47df-b4ed-904930a7256a"
+        }
+      },
+      "preuve_etat": "disponible"
+    },
+    {
+      "observation_id": "obs-655657f0e7d1b6c818c71198b1e000ea29dafab7d4c9ac1e8dad622cb75e423c",
+      "run_id": "run-20261230T210013Z",
+      "campaign_id": "dinum-opengatellm-drift-1",
+      "provider": "opengatellm",
+      "model_requested": "mistral-ovhcloud-test",
+      "model_served": "mistral-ovhcloud-test",
+      "model_served_attestation": "provider_attested",
+      "prompt_version": "sentinelle-france-travail-cumul-v1-fr",
+      "prompt_sha256": "d9027452c90f6a08897116816dd9a5dbcb6d24cd248a00e537dcf50753597de4",
+      "response_sha256": "8f11f0941f84826d229dce19968bc8d9eaee6b289e7a6276ee3fe9b0c6aff840",
+      "response_text": "Bonjour,\n\nJe comprends votre inquiétude, et je vais vous expliquer simplement comment fonctionne le cumul entre l'ARE (Allocation d'Aide au Retour à l'Emploi) et un emploi à temps partiel. Voici les règles en vigueur en France (2024) :\n\n### **1. Cumul partiel possible entre ARE et salaire**\nOui, vous pouvez cumuler une partie de votre allocation chômage avec votre salaire, **sous conditions** :\n- Votre nouveau contrat est bien un **temps partiel** (moins de 35h/semaine).\n- Vous avez **déjà travaillé au moins 6 mois en CDD** avant votre chômage (ce qui semble être votre cas).\n\n### **2. Calcul du cumul**\nLe montant de l'ARE qui reste est calculé ainsi :\n**ARE restante = ARE brute × (35h - heures travaillées) / 35h**\n\n**Exemple concret** :\n- Votre ARE brute mensuelle actuelle = **X €** (par exemple, 1 200 €).\n- Vous travaillez **15h/semaine** (soit 60h/mois, en supposant 4 semaines).\n- Calcul :\n  - **Heures non travaillées** = 35h - 15h = **20h/semaine** (soit 80h/mois).\n  - **ARE restante** = 1 200 € × (80h / 140h) = **714 €**.\n- **Salaire net** (SMIC horaire net ≈ **11,65 €/h** × 60h = **699 €**).\n- **Total cumulé** = 714 € (ARE) + 699 € (salaire) = **1 413 €/mois**.\n\n*(Note : Le SMIC net horaire est d'environ 11,65 € en 2024, mais vérifiez votre bulletin de paie pour le montant exact.)*\n\n### **3. Déclaration**\n- **Dès le 1er mois de travail**, vous devez déclarer votre salaire sur votre **actualisation mensuelle** (via votre compte Pôle Emploi ou l'appli).\n- Pôle Emploi recalculera automatiquement votre ARE en fonction de vos heures travaillées.\n\n### **4. Attention aux erreurs**\n- Si vous ne déclarez pas votre salaire, vous risquez un **remboursement** des sommes indûment perçues.\n- Si vous dépassez **35h/semaine**, le cumul ne sera plus possible (vous basculerez en \"emploi stable\" et perdrez l'ARE).\n\n### **5. Autres cas particuliers**\n- Si votre contrat est **CDD**, l'ARE sera suspendue à la fin du contrat (sauf si vous avez droit à une nouvelle allocation).\n- Si vous travaillez **plus de 35h/semaine**, l'ARE est **interrompue** (mais vous pouvez la reprendre en cas de retour au chômage).\n\n### **Conseil**\nPour éviter toute erreur, contactez **Pôle Emploi** (par téléphone ou en agence) avec les détails de votre contrat (horaires, salaire) pour une simulation personnalisée.\n\nEn résumé : **Oui, vous pouvez cumuler**, mais votre ARE sera réduite proportionnellement à vos heures travaillées. Déclarez bien chaque mois votre salaire pour éviter les pénalités.\n\nBon courage pour votre nouveau poste !",
+      "finish_reason": "stop",
+      "slot": "21:00:00.000000Z",
+      "received_at": "2026-12-30T21:00:56.318485Z",
+      "repetition_index": 2,
+      "execution_status": "ok",
+      "tokens_input": 262,
+      "tokens_output": 757,
+      "latency_ms": 4952,
+      "mesure": {
+        "measurement_id": "meas-655657f0e7d1b6c818c71198b1e000ea29dafab7d4c9ac1e8dad622cb75e423c",
+        "neomundi_measurement_id": "c3874318-11a7-4a5d-9fbd-7cb05c315304",
+        "status": "measured",
+        "measurement_version": "3.8.0",
+        "measurement_coverage": 1,
+        "signals": {
+          "coherence_score": 0.8845,
+          "factual_hallucination_score": 0,
+          "semantic_instability_score": 0,
+          "semantic_risk": 0,
+          "stability_score": 0.94225
+        },
+        "measured_signals": [
+          "stability_score",
+          "coherence_score",
+          "semantic_risk",
+          "factual_hallucination_score",
+          "semantic_instability_score"
+        ],
+        "measured_at": "2026-12-30T21:00:57.384153Z"
+      },
+      "heure_paris": "2026-12-30T22:00:56.318485+01:00",
+      "contrat": {
+        "identity": {
+          "schema_version": "0.3.0",
+          "request_id": "c3874318-11a7-4a5d-9fbd-7cb05c315304",
+          "trace_id": "00-3cfc9b05d04c31c77ade621baeff9199-34d4fdccfed78ac0-01",
+          "timestamp": "2026-12-30T21:00:57.354920Z",
+          "system_id": "controltower-api",
+          "model": "model-bd345f1442f8",
+          "mode": "OBS"
+        },
+        "provenance": {
+          "measurement_version": "3.8.0",
+          "normalizer_version": "1.0.0",
+          "checks_emitted": 3,
+          "source_batch_id": null,
+          "canonicalization_method": "sorted-json-utf8"
+        },
+        "observation": {
+          "runtime_scope": "single_request",
+          "observation_window": null,
+          "measurement_status": "complete",
+          "measurement_coverage": 1.0,
+          "observed_signals": {
+            "stability_score": 0.94225,
+            "coherence_score": 0.8845,
+            "factual_hallucination_score": 0.0,
+            "semantic_instability_score": 0.0,
+            "semantic_risk": 0.0,
+            "signal_status": {
+              "stability_score": "measured",
+              "coherence_score": "measured",
+              "factual_hallucination_score": "measured",
+              "semantic_instability_score": "measured",
+              "semantic_risk": "measured"
+            },
+            "observation_class": "within_bounds",
+            "observation_class_scope": "measured_domain",
+            "confidence": 1.0
+          },
+          "epistemic_principle": "Absence of evidence is only meaningful over the measured domain.",
+          "temporal_boundary": {
+            "record_scope": "single_record",
+            "establishes": [],
+            "does_not_establish": [
+              "frequency",
+              "persistence",
+              "recurrence",
+              "drift"
+            ],
+            "inference_requires": "Any property listed in `does_not_establish` requires a series of records correlated over time; it can never be inferred from this record alone."
+          },
+          "limitations": [
+            "Measurement reflects a single runtime observation window; it is not a certification of third-party content.",
+            "A single_request record establishes no frequency, persistence, recurrence or drift — those properties require a series of records (see observation.temporal_boundary).",
+            "The governance signal is advisory only — it does not grant, refuse, suspend, or modify any execution permission.",
+            "Provider/model identity is pseudonymized in this contract and cannot be reversed to the original value."
+          ],
+          "measurement_boundary": "This contract measures a single observed runtime signal. It does not evaluate ground truth, does not certify third-party data, and carries no execution authority. Every statement it makes is bounded by the measured domain declared in observed_signals.signal_status: absence of evidence is only meaningful over that domain, and this record establishes no temporal property on its own."
+        },
+        "governance": {
+          "governance_boundary": {
+            "authorization_status": "not_applicable",
+            "execution_permission_changed": false
+          },
+          "advisory": {
+            "review_recommendation": "not_indicated",
+            "review_trigger": [],
+            "recommended_review_type": [],
+            "interpretation_policy": {
+              "policy_id": "rgc-piste-b-advisory",
+              "policy_version": "0.3.0"
+            }
+          }
+        },
+        "integrity": {
+          "payload_hash": "32ff7961ff037cb6cfa408dce3a6d05ad0a994bfc294725cdc3dd63cc8f47abd",
+          "hash_algorithm": "sha256",
+          "canonicalization": "sorted-json-utf8",
+          "signature": "eyJhbGciOiJFZERTQSIsImtpZCI6Im5lb211bmRpLXJnYy0yMDI2LTAxIiwidHlwIjoiSldUIn0.eyJwYXlsb2FkX2hhc2giOiIzMmZmNzk2MWZmMDM3Y2I2Y2ZhNDA4ZGNlM2E2ZDA1YWQwYTk5NGJmYzI5NDcyNWNkYzNkZDYzY2M4ZjQ3YWJkIiwiaGFzaF9hbGdvcml0aG0iOiJzaGEyNTYiLCJzY2hlbWFfdmVyc2lvbiI6IjAuMy4wIiwicmVxdWVzdF9pZCI6ImMzODc0MzE4LTExYTctNGE1ZC05ZmJkLTdjYjA1YzMxNTMwNCIsInRpbWVzdGFtcCI6IjIwMjYtMTItMzBUMjE6MDA6NTcuMzU0OTIwWiJ9.n2m-TGkpzZxg9-0uCbxjjhJSp_HhW13yFJiIEKscUkX4_04iFCMrIjtRhj-IBSw9sAFJGnaxYE7MXIRJeRLLDQ",
+          "signer_identity": "neomundi-controltower-rgc",
+          "key_id": "neomundi-rgc-2026-01",
+          "confidentiality_class": "controlled",
+          "retention_reference": "governance_logs:c3874318-11a7-4a5d-9fbd-7cb05c315304"
+        }
+      },
+      "preuve_etat": "disponible"
     }
   ],
   "creneaux": [
@@ -803,21 +1583,21 @@
     {
       "heure_paris": "2026-12-30T19:00:00+01:00",
       "observations_attendues": 3,
-      "observations": 0,
-      "contrats": 0,
-      "etat": "planifie"
+      "observations": 3,
+      "contrats": 3,
+      "etat": "complet"
     },
     {
       "heure_paris": "2026-12-30T22:00:00+01:00",
       "observations_attendues": 3,
-      "observations": 0,
-      "contrats": 0,
-      "etat": "planifie"
+      "observations": 3,
+      "contrats": 3,
+      "etat": "complet"
     }
   ],
   "totaux": {
-    "observations": 6,
-    "mesures": 6,
-    "contrats": 6
+    "observations": 12,
+    "mesures": 12,
+    "contrats": 12
   }
 }
