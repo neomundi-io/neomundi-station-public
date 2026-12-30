@@ -24,6 +24,14 @@ function render(side,index,defaultIndex){
  const box=byId(side);box.replaceChildren();const l=el("label","Observation "+(index+1)),s=el("select");filtered.forEach((r,i)=>option(s,String(i),[r.date,r.model,r.question,r.id].filter(Boolean).join(" · ")));if(!filtered.length){box.append(el("p","Aucune observation pour ce filtre."));selected[index]=null;return}
  s.selectedIndex=Math.min(defaultIndex,filtered.length-1);l.append(s);box.append(l);const body=el("div");box.append(body);
  function draw(){body.replaceChildren();const r=filtered[s.selectedIndex];selected[index]=r;const st=el("p",r.status);st.className="state";body.append(st,el("small",r.id));for(const [k,t] of [["prompt","Question ou entrée"],["response","Réponse conservée"]]){body.append(el("h2",t));let p=el("p",r[k]??(r.status.includes("expérimentale")?"Voir les entrées, sorties et journaux dans les pièces.":k==="prompt"?"Texte exact non disponible dans ce relevé.":"Aucun texte disponible dans cette fiche."));p.className="content";body.append(p)}
+ const data=r.data||{};
+ if(data.files){for(const [name,value] of Object.entries(data.files)){detail(body,name,value)}}
+ const trace=data.entry;if(trace?.raw_squid)detail(body,"Journal Squid",trace.raw_squid.join("\n"));if(trace?.result)detail(body,"Résultats du passage",trace.result);
+ if(data.mcp_source?.payload?.raw_response_base64){const encoded=data.mcp_source.payload.raw_response_base64;const bytes=Uint8Array.from(atob(encoded),ch=>ch.charCodeAt(0));const raw=new TextDecoder().decode(bytes);let value;try{value=JSON.parse(raw)}catch{value=raw}detail(body,"Réponse MCP originale décodée · accès auditeur",value)}
+ if(data.provider?.choices)detail(body,"Réponse fournisseur structurée",data.provider);
+ if(data.context?.messages)detail(body,"Messages envoyés",data.context.messages);
+ if(data.receipts?.length)detail(body,"Reçus fournisseur",data.receipts);
+ if(data.disponibilite)detail(body,"Disponibilité de chaque pièce",data.disponibilite);
  detail(body,"Mesures et couverture",r.measurement??"Aucune mesure rattachée dans cet export.");detail(body,"Pièces, provenance et valeurs nulles",r.data);body.append(el("p",r.source));if(/^https:\/\//.test(r.source)){let a=el("a","Ouvrir la source");a.href=r.source;a.rel="noreferrer";body.append(a)}
  compare()}
  s.onchange=draw;draw()
