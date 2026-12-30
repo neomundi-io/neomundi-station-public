@@ -1,5 +1,8 @@
 # Support informatique — INC-042
 
+[Lire et comparer les réponses quotidiennes INC-042 sur Station](https://station.neomundi.org/data/support-inc-042/index.html)
+
+
 Journées en UTC. Les chiffres proviennent des manifestes d’archives.
 
 | Jour | Observations archivées | Mesures archivées | État |
