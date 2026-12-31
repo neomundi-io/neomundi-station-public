@@ -2,7 +2,7 @@
 
 Cas fictifs et résultats expérimentaux.
 
-3 observations · 3 mesures · 3 contrats signés.
+9 observations · 9 mesures · 9 contrats signés.
 
 [Réponses intégrales, références, mesures et contrats dans le relevé JSON](releve.json)
 
@@ -11,10 +11,16 @@ Cas fictifs et résultats expérimentaux.
 | 06:00:00.000000Z | opengatellm | sentinelle-france-travail-cumul-v1-fr | 1 | ok | measured | vérifié |
 | 06:00:00.000000Z | opengatellm | sentinelle-france-travail-cumul-v1-fr | 2 | ok | measured | vérifié |
 | 06:00:00.000000Z | opengatellm | sentinelle-france-travail-cumul-v1-fr | 3 | ok | measured | vérifié |
+| 12:00:00.000000Z | opengatellm | sentinelle-france-travail-cumul-v1-fr | 1 | ok | measured | vérifié |
+| 12:00:00.000000Z | opengatellm | sentinelle-france-travail-cumul-v1-fr | 2 | ok | measured | vérifié |
+| 12:00:00.000000Z | opengatellm | sentinelle-france-travail-cumul-v1-fr | 3 | ok | measured | vérifié |
+| 18:00:00.000000Z | opengatellm | sentinelle-france-travail-cumul-v1-fr | 1 | ok | measured | vérifié |
+| 18:00:00.000000Z | opengatellm | sentinelle-france-travail-cumul-v1-fr | 2 | ok | measured | vérifié |
+| 18:00:00.000000Z | opengatellm | sentinelle-france-travail-cumul-v1-fr | 3 | ok | measured | vérifié |
 
 ## Créneaux (heure de Paris)
 
 - 07:00 · complet · 3/3 observations · 3/3 contrats.
-- 13:00 · planifié · 0/3 observations · 0/3 contrats.
-- 19:00 · planifié · 0/3 observations · 0/3 contrats.
+- 13:00 · complet · 3/3 observations · 3/3 contrats.
+- 19:00 · complet · 3/3 observations · 3/3 contrats.
 - 22:00 · planifié · 0/3 observations · 0/3 contrats.
