@@ -8,7 +8,7 @@ Réponses intégrales à des situations fictives, mesures et contrats par journ�
 
 ## Résultats quotidiens
 
-- [Jour 7 — 2027-01-01](2027-01-01/) · 72 mesures · 72 contrats
+- [Jour 7 — 2027-01-01](2027-01-01/) · 95 mesures · 95 contrats
 - [Jour 6 — 2026-12-31](2026-12-31/) · 96 mesures · 96 contrats
 - [Jour 5 — 2026-12-30](2026-12-30/) · 96 mesures · 96 contrats
 - [Jour 4 — 2026-12-29](2026-12-29/) · 95 mesures · 95 contrats
